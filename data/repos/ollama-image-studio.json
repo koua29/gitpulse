@@ -2,10 +2,10 @@
  "name": "ollama-image-studio",
  "paths": [
   {
-   "count": 4,
+   "count": 3,
    "path": "/koua29/ollama-image-studio",
    "title": "Overview",
-   "uniques": 4
+   "uniques": 3
   },
   {
    "count": 2,
@@ -16,11 +16,6 @@
  ],
  "private": false,
  "referrers": [
-  {
-   "count": 1,
-   "referrer": "DuckDuckGo",
-   "uniques": 1
-  },
   {
    "count": 1,
    "referrer": "github.com",
@@ -647,6 +642,12 @@
    "watchers": 0
   },
   "2026-11-28": {
+   "forks": 1,
+   "open_issues": 0,
+   "stars": 1,
+   "watchers": 0
+  },
+  "2026-11-29": {
    "forks": 1,
    "open_issues": 0,
    "stars": 1,
@@ -1359,6 +1360,12 @@
   "2026-11-27": {
    "clone_uniques": 1,
    "clones": 2,
+   "view_uniques": 0,
+   "views": 0
+  },
+  "2026-11-28": {
+   "clone_uniques": 1,
+   "clones": 1,
    "view_uniques": 0,
    "views": 0
   }

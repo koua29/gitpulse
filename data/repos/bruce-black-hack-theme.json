@@ -2,10 +2,10 @@
  "name": "bruce-black-hack-theme",
  "paths": [
   {
-   "count": 21,
+   "count": 22,
    "path": "/koua29/bruce-black-hack-theme",
    "title": "Overview",
-   "uniques": 13
+   "uniques": 14
   },
   {
    "count": 6,
@@ -32,6 +32,12 @@
    "uniques": 1
   },
   {
+   "count": 3,
+   "path": "/koua29/bruce-black-hack-theme/tree/2e7df9f484299e2c742fc85595159199e9d7adc9/Black_Hack",
+   "title": "/tree/2e7df9f484299e2c742fc85595159199e9d7adc9/Black_Hack",
+   "uniques": 1
+  },
+  {
    "count": 2,
    "path": "/koua29/bruce-black-hack-theme/commit/2e7df9f484299e2c742fc85595159199e9d7adc9",
    "title": "/commit/2e7df9f484299e2c742fc85595159199e9d7adc9",
@@ -51,12 +57,6 @@
   },
   {
    "count": 2,
-   "path": "/koua29/bruce-black-hack-theme/tree/2e7df9f484299e2c742fc85595159199e9d7adc9/Black_Hack",
-   "title": "/tree/2e7df9f484299e2c742fc85595159199e9d7adc9/Black_Hack",
-   "uniques": 1
-  },
-  {
-   "count": 2,
    "path": "/koua29/bruce-black-hack-theme/upload/main",
    "title": "/upload/main",
    "uniques": 1
@@ -65,9 +65,9 @@
  "private": false,
  "referrers": [
   {
-   "count": 12,
+   "count": 13,
    "referrer": "github.com",
-   "uniques": 10
+   "uniques": 11
   },
   {
    "count": 1,
@@ -586,6 +586,12 @@
    "watchers": 0
   },
   "2026-11-28": {
+   "forks": 0,
+   "open_issues": 0,
+   "stars": 6,
+   "watchers": 0
+  },
+  "2026-11-29": {
    "forks": 0,
    "open_issues": 0,
    "stars": 6,
@@ -1180,6 +1186,12 @@
    "clones": 2,
    "view_uniques": 2,
    "views": 9
+  },
+  "2026-11-28": {
+   "clone_uniques": 0,
+   "clones": 0,
+   "view_uniques": 2,
+   "views": 2
   }
  },
  "url": "https://github.com/koua29/bruce-black-hack-theme"

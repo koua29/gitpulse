@@ -2,13 +2,13 @@
  "name": "bruce-fallout-theme",
  "paths": [
   {
-   "count": 12,
+   "count": 14,
    "path": "/koua29/bruce-fallout-theme",
    "title": "Overview",
-   "uniques": 11
+   "uniques": 13
   },
   {
-   "count": 5,
+   "count": 4,
    "path": "/koua29/bruce-fallout-theme/blob/main/docs/hero.png",
    "title": "/blob/main/docs/hero.png",
    "uniques": 3
@@ -20,18 +20,6 @@
    "uniques": 2
   },
   {
-   "count": 2,
-   "path": "/koua29/bruce-fallout-theme/tree/main/Fallout_PipBoy/140px",
-   "title": "/tree/main/Fallout_PipBoy/140px",
-   "uniques": 2
-  },
-  {
-   "count": 2,
-   "path": "/koua29/bruce-fallout-theme/blob/main/Fallout_PipBoy/140px/Wifi.png",
-   "title": "/blob/main/Fallout_PipBoy/140px/Wifi.png",
-   "uniques": 1
-  },
-  {
    "count": 1,
    "path": "/koua29/bruce-fallout-theme/blob/main/Fallout_PipBoy/140px/Clock.png",
    "title": "/blob/main/Fallout_PipBoy/140px/Clock.png",
@@ -41,6 +29,24 @@
    "count": 1,
    "path": "/koua29/bruce-fallout-theme/blob/main/Fallout_PipBoy/140px/Files.png",
    "title": "/blob/main/Fallout_PipBoy/140px/Files.png",
+   "uniques": 1
+  },
+  {
+   "count": 1,
+   "path": "/koua29/bruce-fallout-theme/blob/main/Fallout_PipBoy/192px/Ble.png",
+   "title": "/blob/main/Fallout_PipBoy/192px/Ble.png",
+   "uniques": 1
+  },
+  {
+   "count": 1,
+   "path": "/koua29/bruce-fallout-theme/blob/main/Fallout_PipBoy/192px/Theme_Fallout_PipBoy.json",
+   "title": "/blob/main/Fallout_PipBoy/192px/Theme_Fallout_PipBoy.json",
+   "uniques": 1
+  },
+  {
+   "count": 1,
+   "path": "/koua29/bruce-fallout-theme/blob/main/Fallout_PipBoy/192px/Wifi.png",
+   "title": "/blob/main/Fallout_PipBoy/192px/Wifi.png",
    "uniques": 1
   },
   {
@@ -59,9 +65,9 @@
  "private": false,
  "referrers": [
   {
-   "count": 7,
+   "count": 8,
    "referrer": "github.com",
-   "uniques": 7
+   "uniques": 8
   },
   {
    "count": 2,
@@ -646,6 +652,12 @@
    "watchers": 0
   },
   "2026-11-28": {
+   "forks": 0,
+   "open_issues": 0,
+   "stars": 5,
+   "watchers": 0
+  },
+  "2026-11-29": {
    "forks": 0,
    "open_issues": 0,
    "stars": 5,
@@ -1306,6 +1318,12 @@
    "clones": 0,
    "view_uniques": 0,
    "views": 0
+  },
+  "2026-11-28": {
+   "clone_uniques": 1,
+   "clones": 1,
+   "view_uniques": 3,
+   "views": 9
   }
  },
  "url": "https://github.com/koua29/bruce-fallout-theme"

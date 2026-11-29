@@ -2,18 +2,18 @@
  "name": "bruce-launcher",
  "paths": [
   {
-   "count": 7,
+   "count": 5,
    "path": "/koua29/bruce-launcher",
    "title": "Overview",
-   "uniques": 6
+   "uniques": 5
   }
  ],
  "private": false,
  "referrers": [
   {
-   "count": 6,
+   "count": 4,
    "referrer": "github.com",
-   "uniques": 5
+   "uniques": 4
   },
   {
    "count": 1,
@@ -641,6 +641,12 @@
    "watchers": 0
   },
   "2026-11-28": {
+   "forks": 0,
+   "open_issues": 0,
+   "stars": 4,
+   "watchers": 0
+  },
+  "2026-11-29": {
    "forks": 0,
    "open_issues": 0,
    "stars": 4,
@@ -1353,6 +1359,12 @@
   "2026-11-27": {
    "clone_uniques": 0,
    "clones": 0,
+   "view_uniques": 0,
+   "views": 0
+  },
+  "2026-11-28": {
+   "clone_uniques": 1,
+   "clones": 1,
    "view_uniques": 0,
    "views": 0
   }

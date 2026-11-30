@@ -2,10 +2,10 @@
  "name": "bruce-wheel-theme",
  "paths": [
   {
-   "count": 20,
+   "count": 19,
    "path": "/koua29/bruce-wheel-theme",
    "title": "Overview",
-   "uniques": 17
+   "uniques": 16
   },
   {
    "count": 2,
@@ -53,9 +53,9 @@
  "private": false,
  "referrers": [
   {
-   "count": 10,
+   "count": 9,
    "referrer": "github.com",
-   "uniques": 8
+   "uniques": 7
   },
   {
    "count": 4,
@@ -694,6 +694,12 @@
    "watchers": 0
   },
   "2026-11-29": {
+   "forks": 0,
+   "open_issues": 0,
+   "stars": 6,
+   "watchers": 0
+  },
+  "2026-11-30": {
    "forks": 0,
    "open_issues": 0,
    "stars": 6,
@@ -1414,6 +1420,12 @@
    "clones": 1,
    "view_uniques": 2,
    "views": 4
+  },
+  "2026-11-29": {
+   "clone_uniques": 1,
+   "clones": 1,
+   "view_uniques": 0,
+   "views": 0
   }
  },
  "url": "https://github.com/koua29/bruce-wheel-theme"

@@ -2,10 +2,10 @@
  "name": "bruce-ble-finder",
  "paths": [
   {
-   "count": 19,
+   "count": 18,
    "path": "/koua29/bruce-ble-finder",
    "title": "Overview",
-   "uniques": 10
+   "uniques": 9
   },
   {
    "count": 8,
@@ -694,6 +694,12 @@
    "watchers": 0
   },
   "2026-11-30": {
+   "forks": 0,
+   "open_issues": 0,
+   "stars": 9,
+   "watchers": 0
+  },
+  "2026-12-02": {
    "forks": 0,
    "open_issues": 0,
    "stars": 9,
@@ -1420,6 +1426,12 @@
    "clones": 0,
    "view_uniques": 1,
    "views": 1
+  },
+  "2026-11-30": {
+   "clone_uniques": 0,
+   "clones": 0,
+   "view_uniques": 0,
+   "views": 0
   }
  },
  "url": "https://github.com/koua29/bruce-ble-finder"

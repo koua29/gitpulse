@@ -2,16 +2,16 @@
  "name": "bruce-flock-detector",
  "paths": [
   {
-   "count": 31,
+   "count": 29,
    "path": "/koua29/bruce-flock-detector",
    "title": "Overview",
-   "uniques": 26
+   "uniques": 23
   },
   {
-   "count": 9,
+   "count": 11,
    "path": "/koua29/bruce-flock-detector/blob/main/README.md",
    "title": "/blob/main/README.md",
-   "uniques": 9
+   "uniques": 10
   },
   {
    "count": 9,
@@ -26,15 +26,15 @@
    "uniques": 4
   },
   {
-   "count": 2,
-   "path": "/koua29/bruce-flock-detector/blob/main/.gitignore",
-   "title": "/blob/main/.gitignore",
-   "uniques": 2
+   "count": 3,
+   "path": "/koua29/bruce-flock-detector/blob/main/docs/amazon-B0B7NVMBPL.jpg",
+   "title": "/blob/main/docs/amazon-B0B7NVMBPL.jpg",
+   "uniques": 3
   },
   {
    "count": 2,
-   "path": "/koua29/bruce-flock-detector/blob/main/docs/amazon-B0B7NVMBPL.jpg",
-   "title": "/blob/main/docs/amazon-B0B7NVMBPL.jpg",
+   "path": "/koua29/bruce-flock-detector/blob/main/.gitignore",
+   "title": "/blob/main/.gitignore",
    "uniques": 2
   },
   {
@@ -51,14 +51,14 @@
   },
   {
    "count": 1,
-   "path": "/koua29/bruce-flock-detector/blob/main/docs/ras.jpg",
-   "title": "/blob/main/docs/ras.jpg",
+   "path": "/koua29/bruce-flock-detector/blob/main/docs/amazon-B0C1FCZM94.jpg",
+   "title": "/blob/main/docs/amazon-B0C1FCZM94.jpg",
    "uniques": 1
   },
   {
    "count": 1,
-   "path": "/koua29/bruce-flock-detector/blob/main/docs/ui-catalog.svg",
-   "title": "/blob/main/docs/ui-catalog.svg",
+   "path": "/koua29/bruce-flock-detector/blob/main/docs/ras.jpg",
+   "title": "/blob/main/docs/ras.jpg",
    "uniques": 1
   }
  ],
@@ -70,9 +70,9 @@
    "uniques": 16
   },
   {
-   "count": 3,
+   "count": 5,
    "referrer": "Google",
-   "uniques": 3
+   "uniques": 4
   },
   {
    "count": 1,
@@ -712,6 +712,12 @@
    "watchers": 0
   },
   "2026-11-30": {
+   "forks": 1,
+   "open_issues": 0,
+   "stars": 24,
+   "watchers": 0
+  },
+  "2026-12-02": {
    "forks": 1,
    "open_issues": 0,
    "stars": 24,
@@ -1438,6 +1444,12 @@
    "clones": 1,
    "view_uniques": 2,
    "views": 4
+  },
+  "2026-11-30": {
+   "clone_uniques": 2,
+   "clones": 2,
+   "view_uniques": 2,
+   "views": 6
   }
  },
  "url": "https://github.com/koua29/bruce-flock-detector"

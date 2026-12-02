@@ -2,22 +2,10 @@
  "name": "bruce-breakout",
  "paths": [
   {
-   "count": 9,
+   "count": 8,
    "path": "/koua29/bruce-breakout",
    "title": "Overview",
-   "uniques": 7
-  },
-  {
-   "count": 2,
-   "path": "/koua29/bruce-breakout/blob/main/Breakout.js",
-   "title": "/blob/main/Breakout.js",
-   "uniques": 1
-  },
-  {
-   "count": 1,
-   "path": "/koua29/bruce-breakout/tree/main/docs",
-   "title": "/tree/main/docs",
-   "uniques": 1
+   "uniques": 6
   }
  ],
  "private": false,
@@ -654,6 +642,12 @@
    "watchers": 0
   },
   "2026-11-30": {
+   "forks": 0,
+   "open_issues": 0,
+   "stars": 2,
+   "watchers": 0
+  },
+  "2026-12-02": {
    "forks": 0,
    "open_issues": 0,
    "stars": 2,
@@ -1378,6 +1372,12 @@
   "2026-11-29": {
    "clone_uniques": 1,
    "clones": 1,
+   "view_uniques": 0,
+   "views": 0
+  },
+  "2026-11-30": {
+   "clone_uniques": 0,
+   "clones": 0,
    "view_uniques": 0,
    "views": 0
   }

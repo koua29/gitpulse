@@ -2,10 +2,10 @@
  "name": "bruce-tv-b-gone",
  "paths": [
   {
-   "count": 8,
+   "count": 11,
    "path": "/koua29/bruce-tv-b-gone",
    "title": "Overview",
-   "uniques": 7
+   "uniques": 9
   },
   {
    "count": 5,
@@ -48,20 +48,14 @@
    "path": "/koua29/bruce-tv-b-gone/issues",
    "title": "/issues",
    "uniques": 1
-  },
-  {
-   "count": 1,
-   "path": "/koua29/bruce-tv-b-gone/tree/main/docs",
-   "title": "/tree/main/docs",
-   "uniques": 1
   }
  ],
  "private": false,
  "referrers": [
   {
-   "count": 7,
+   "count": 10,
    "referrer": "github.com",
-   "uniques": 5
+   "uniques": 7
   },
   {
    "count": 1,
@@ -707,6 +701,12 @@
    "watchers": 0
   },
   "2026-12-02": {
+   "forks": 0,
+   "open_issues": 0,
+   "stars": 7,
+   "watchers": 0
+  },
+  "2026-12-03": {
    "forks": 0,
    "open_issues": 0,
    "stars": 7,
@@ -1439,6 +1439,18 @@
    "clones": 0,
    "view_uniques": 1,
    "views": 9
+  },
+  "2026-12-01": {
+   "clone_uniques": 3,
+   "clones": 3,
+   "view_uniques": 1,
+   "views": 1
+  },
+  "2026-12-02": {
+   "clone_uniques": 0,
+   "clones": 0,
+   "view_uniques": 2,
+   "views": 2
   }
  },
  "url": "https://github.com/koua29/bruce-tv-b-gone"

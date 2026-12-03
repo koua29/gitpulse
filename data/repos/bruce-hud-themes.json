@@ -14,10 +14,10 @@
    "uniques": 3
   },
   {
-   "count": 3,
+   "count": 4,
    "path": "/koua29/bruce-hud-themes/blob/main/README.md",
    "title": "/blob/main/README.md",
-   "uniques": 3
+   "uniques": 4
   },
   {
    "count": 2,
@@ -47,14 +47,19 @@
  "private": false,
  "referrers": [
   {
-   "count": 8,
+   "count": 7,
    "referrer": "github.com",
-   "uniques": 7
+   "uniques": 6
   },
   {
    "count": 3,
    "referrer": "search.brave.com",
    "uniques": 2
+  },
+  {
+   "count": 1,
+   "referrer": "yandex.ru",
+   "uniques": 1
   }
  ],
  "snapshots": {
@@ -695,6 +700,12 @@
    "watchers": 0
   },
   "2026-12-02": {
+   "forks": 0,
+   "open_issues": 0,
+   "stars": 3,
+   "watchers": 0
+  },
+  "2026-12-03": {
    "forks": 0,
    "open_issues": 0,
    "stars": 3,
@@ -1427,6 +1438,18 @@
    "clones": 0,
    "view_uniques": 0,
    "views": 0
+  },
+  "2026-12-01": {
+   "clone_uniques": 2,
+   "clones": 3,
+   "view_uniques": 2,
+   "views": 2
+  },
+  "2026-12-02": {
+   "clone_uniques": 2,
+   "clones": 2,
+   "view_uniques": 1,
+   "views": 1
   }
  },
  "url": "https://github.com/koua29/bruce-hud-themes"

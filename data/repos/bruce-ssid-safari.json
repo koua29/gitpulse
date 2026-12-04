@@ -5,7 +5,7 @@
    "count": 5,
    "path": "/koua29/bruce-ssid-safari",
    "title": "Overview",
-   "uniques": 5
+   "uniques": 4
   },
   {
    "count": 1,
@@ -19,7 +19,7 @@
   {
    "count": 5,
    "referrer": "github.com",
-   "uniques": 5
+   "uniques": 4
   }
  ],
  "snapshots": {
@@ -666,6 +666,12 @@
    "watchers": 0
   },
   "2026-12-03": {
+   "forks": 0,
+   "open_issues": 0,
+   "stars": 6,
+   "watchers": 0
+  },
+  "2026-12-04": {
    "forks": 0,
    "open_issues": 0,
    "stars": 6,
@@ -1406,6 +1412,12 @@
    "views": 0
   },
   "2026-12-02": {
+   "clone_uniques": 0,
+   "clones": 0,
+   "view_uniques": 1,
+   "views": 1
+  },
+  "2026-12-03": {
    "clone_uniques": 0,
    "clones": 0,
    "view_uniques": 1,

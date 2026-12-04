@@ -2,21 +2,21 @@
  "name": "bruce-lan-scanner",
  "paths": [
   {
-   "count": 4,
+   "count": 5,
    "path": "/koua29/bruce-lan-scanner",
    "title": "Overview",
-   "uniques": 4
+   "uniques": 5
+  },
+  {
+   "count": 1,
+   "path": "/koua29/bruce-lan-scanner/blob/main/Lan Scanner.js",
+   "title": "/blob/main/Lan Scanner.js",
+   "uniques": 1
   },
   {
    "count": 1,
    "path": "/koua29/bruce-lan-scanner/blob/main/docs/scanning.jpg",
    "title": "/blob/main/docs/scanning.jpg",
-   "uniques": 1
-  },
-  {
-   "count": 1,
-   "path": "/koua29/bruce-lan-scanner/issues",
-   "title": "/issues",
    "uniques": 1
   },
   {
@@ -29,9 +29,9 @@
  "private": false,
  "referrers": [
   {
-   "count": 3,
+   "count": 4,
    "referrer": "github.com",
-   "uniques": 3
+   "uniques": 4
   }
  ],
  "snapshots": {
@@ -678,6 +678,12 @@
    "watchers": 0
   },
   "2026-12-03": {
+   "forks": 0,
+   "open_issues": 0,
+   "stars": 8,
+   "watchers": 0
+  },
+  "2026-12-04": {
    "forks": 0,
    "open_issues": 0,
    "stars": 8,
@@ -1422,6 +1428,12 @@
    "clones": 1,
    "view_uniques": 0,
    "views": 0
+  },
+  "2026-12-03": {
+   "clone_uniques": 1,
+   "clones": 1,
+   "view_uniques": 3,
+   "views": 3
   }
  },
  "url": "https://github.com/koua29/bruce-lan-scanner"

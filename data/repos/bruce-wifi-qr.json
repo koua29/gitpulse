@@ -2,18 +2,24 @@
  "name": "bruce-wifi-qr",
  "paths": [
   {
-   "count": 2,
+   "count": 5,
    "path": "/koua29/bruce-wifi-qr",
    "title": "Overview",
-   "uniques": 2
+   "uniques": 5
+  },
+  {
+   "count": 1,
+   "path": "/koua29/bruce-wifi-qr/blob/main/WiFi QR.js",
+   "title": "/blob/main/WiFi QR.js",
+   "uniques": 1
   }
  ],
  "private": false,
  "referrers": [
   {
-   "count": 2,
+   "count": 3,
    "referrer": "github.com",
-   "uniques": 2
+   "uniques": 3
   }
  ],
  "snapshots": {
@@ -660,6 +666,12 @@
    "watchers": 0
   },
   "2026-12-03": {
+   "forks": 0,
+   "open_issues": 0,
+   "stars": 1,
+   "watchers": 0
+  },
+  "2026-12-04": {
    "forks": 0,
    "open_issues": 0,
    "stars": 1,
@@ -1404,6 +1416,12 @@
    "clones": 0,
    "view_uniques": 0,
    "views": 0
+  },
+  "2026-12-03": {
+   "clone_uniques": 2,
+   "clones": 2,
+   "view_uniques": 3,
+   "views": 4
   }
  },
  "url": "https://github.com/koua29/bruce-wifi-qr"

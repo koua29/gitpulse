@@ -2,10 +2,10 @@
  "name": "bruce-hud-themes",
  "paths": [
   {
-   "count": 17,
+   "count": 21,
    "path": "/koua29/bruce-hud-themes",
    "title": "Overview",
-   "uniques": 12
+   "uniques": 14
   },
   {
    "count": 5,
@@ -47,9 +47,9 @@
  "private": false,
  "referrers": [
   {
-   "count": 7,
+   "count": 10,
    "referrer": "github.com",
-   "uniques": 6
+   "uniques": 8
   },
   {
    "count": 3,
@@ -706,6 +706,12 @@
    "watchers": 0
   },
   "2026-12-03": {
+   "forks": 0,
+   "open_issues": 0,
+   "stars": 3,
+   "watchers": 0
+  },
+  "2026-12-04": {
    "forks": 0,
    "open_issues": 0,
    "stars": 3,
@@ -1450,6 +1456,12 @@
    "clones": 2,
    "view_uniques": 1,
    "views": 1
+  },
+  "2026-12-03": {
+   "clone_uniques": 2,
+   "clones": 2,
+   "view_uniques": 2,
+   "views": 4
   }
  },
  "url": "https://github.com/koua29/bruce-hud-themes"

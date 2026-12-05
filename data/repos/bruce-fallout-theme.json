@@ -2,16 +2,16 @@
  "name": "bruce-fallout-theme",
  "paths": [
   {
-   "count": 18,
+   "count": 19,
    "path": "/koua29/bruce-fallout-theme",
    "title": "Overview",
-   "uniques": 14
+   "uniques": 15
   },
   {
-   "count": 3,
+   "count": 4,
    "path": "/koua29/bruce-fallout-theme/tree/main/Fallout_PipBoy",
    "title": "/tree/main/Fallout_PipBoy",
-   "uniques": 3
+   "uniques": 4
   },
   {
    "count": 2,
@@ -45,6 +45,12 @@
   },
   {
    "count": 1,
+   "path": "/koua29/bruce-fallout-theme/blob/main/Fallout_PipBoy/192px/Fm.png",
+   "title": "/blob/main/Fallout_PipBoy/192px/Fm.png",
+   "uniques": 1
+  },
+  {
+   "count": 1,
    "path": "/koua29/bruce-fallout-theme/blob/main/Fallout_PipBoy/192px/Theme_Fallout_PipBoy.json",
    "title": "/blob/main/Fallout_PipBoy/192px/Theme_Fallout_PipBoy.json",
    "uniques": 1
@@ -53,12 +59,6 @@
    "count": 1,
    "path": "/koua29/bruce-fallout-theme/blob/main/Fallout_PipBoy/192px/Wifi.png",
    "title": "/blob/main/Fallout_PipBoy/192px/Wifi.png",
-   "uniques": 1
-  },
-  {
-   "count": 1,
-   "path": "/koua29/bruce-fallout-theme/commit/8218ecd2e0020b15ba1d14a2a8f0c1bb37543615",
-   "title": "/commit/8218ecd2e0020b15ba1d14a2a8f0c1bb37543615",
    "uniques": 1
   }
  ],
@@ -70,9 +70,14 @@
    "uniques": 7
   },
   {
-   "count": 4,
+   "count": 3,
    "referrer": "bruce.computer",
-   "uniques": 4
+   "uniques": 3
+  },
+  {
+   "count": 1,
+   "referrer": "DuckDuckGo",
+   "uniques": 1
   }
  ],
  "snapshots": {
@@ -677,6 +682,12 @@
    "watchers": 0
   },
   "2026-12-04": {
+   "forks": 0,
+   "open_issues": 0,
+   "stars": 5,
+   "watchers": 0
+  },
+  "2026-12-05": {
    "forks": 0,
    "open_issues": 0,
    "stars": 5,
@@ -1371,6 +1382,12 @@
   "2026-12-03": {
    "clone_uniques": 1,
    "clones": 1,
+   "view_uniques": 2,
+   "views": 4
+  },
+  "2026-12-04": {
+   "clone_uniques": 2,
+   "clones": 2,
    "view_uniques": 2,
    "views": 4
   }

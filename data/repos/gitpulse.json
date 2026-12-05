@@ -1,21 +1,8 @@
 {
  "name": "gitpulse",
- "paths": [
-  {
-   "count": 1,
-   "path": "/koua29/gitpulse",
-   "title": "Overview",
-   "uniques": 1
-  }
- ],
+ "paths": [],
  "private": false,
- "referrers": [
-  {
-   "count": 1,
-   "referrer": "github.com",
-   "uniques": 1
-  }
- ],
+ "referrers": [],
  "snapshots": {
   "2026-08-18": {
    "forks": 0,
@@ -660,6 +647,12 @@
    "watchers": 0
   },
   "2026-12-04": {
+   "forks": 0,
+   "open_issues": 0,
+   "stars": 0,
+   "watchers": 0
+  },
+  "2026-12-05": {
    "forks": 0,
    "open_issues": 0,
    "stars": 0,
@@ -1396,6 +1389,12 @@
   "2026-12-03": {
    "clone_uniques": 4,
    "clones": 5,
+   "view_uniques": 0,
+   "views": 0
+  },
+  "2026-12-04": {
+   "clone_uniques": 5,
+   "clones": 6,
    "view_uniques": 0,
    "views": 0
   }

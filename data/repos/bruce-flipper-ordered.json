@@ -2,15 +2,57 @@
  "name": "bruce-flipper-ordered",
  "paths": [
   {
-   "count": 8,
+   "count": 11,
    "path": "/koua29/bruce-flipper-ordered",
    "title": "Overview",
-   "uniques": 7
+   "uniques": 9
+  },
+  {
+   "count": 7,
+   "path": "/koua29/bruce-flipper-ordered/tree/main/Flipper_Bruce_Complete_By_anonimoKali",
+   "title": "/tree/main/Flipper_Bruce_Complete_By_anonimoKali",
+   "uniques": 1
+  },
+  {
+   "count": 6,
+   "path": "/koua29/bruce-flipper-ordered/tree/main/Flipper_Bruce_Complete_By_anonimoKali/105px",
+   "title": "/tree/main/Flipper_Bruce_Complete_By_anonimoKali/105px",
+   "uniques": 1
+  },
+  {
+   "count": 4,
+   "path": "/koua29/bruce-flipper-ordered/tree/main/Flipper_Bruce_Complete_Black_By_anonimoKali",
+   "title": "/tree/main/Flipper_Bruce_Complete_Black_By_anonimoKali",
+   "uniques": 2
+  },
+  {
+   "count": 3,
+   "path": "/koua29/bruce-flipper-ordered/tree/main/tools",
+   "title": "/tree/main/tools",
+   "uniques": 2
   },
   {
    "count": 2,
-   "path": "/koua29/bruce-flipper-ordered/tree/main/Flipper_Bruce_Complete_Black_By_anonimoKali",
-   "title": "/tree/main/Flipper_Bruce_Complete_Black_By_anonimoKali",
+   "path": "/koua29/bruce-flipper-ordered/blob/main/tools/fix_flipper.py",
+   "title": "/blob/main/tools/fix_flipper.py",
+   "uniques": 2
+  },
+  {
+   "count": 2,
+   "path": "/koua29/bruce-flipper-ordered/blob/main/Flipper_Bruce_Complete_By_anonimoKali/105px/Theme_Flipper_Bruce_Complete_By_anonimoKali.json",
+   "title": "/blob/main/Flipper_Bruce_Complete_By_anonimoKali/105px/Theme_Flipper_Bruce_Complete_By_anonimoKali.json",
+   "uniques": 1
+  },
+  {
+   "count": 2,
+   "path": "/koua29/bruce-flipper-ordered/tree/main",
+   "title": "/tree/main",
+   "uniques": 1
+  },
+  {
+   "count": 2,
+   "path": "/koua29/bruce-flipper-ordered/tree/main/docs",
+   "title": "/tree/main/docs",
    "uniques": 1
   },
   {
@@ -18,44 +60,14 @@
    "path": "/koua29/bruce-flipper-ordered/blob/main/Flipper_Bruce_Complete_Black_By_anonimoKali/105px/1.png",
    "title": "/blob/main/Flipper_Bruce_Complete_Black_By_anonimoKali/105px/1.png",
    "uniques": 1
-  },
-  {
-   "count": 1,
-   "path": "/koua29/bruce-flipper-ordered/blob/main/Flipper_Bruce_Complete_Black_By_anonimoKali/105px/10.png",
-   "title": "/blob/main/Flipper_Bruce_Complete_Black_By_anonimoKali/105px/10.png",
-   "uniques": 1
-  },
-  {
-   "count": 1,
-   "path": "/koua29/bruce-flipper-ordered/blob/main/Flipper_Bruce_Complete_White_By_anonimoKali/105px/1.png",
-   "title": "/blob/main/Flipper_Bruce_Complete_White_By_anonimoKali/105px/1.png",
-   "uniques": 1
-  },
-  {
-   "count": 1,
-   "path": "/koua29/bruce-flipper-ordered/blob/main/tools/fix_flipper.py",
-   "title": "/blob/main/tools/fix_flipper.py",
-   "uniques": 1
-  },
-  {
-   "count": 1,
-   "path": "/koua29/bruce-flipper-ordered/tree/main/Flipper_Bruce_Complete_Black_By_anonimoKali/105px",
-   "title": "/tree/main/Flipper_Bruce_Complete_Black_By_anonimoKali/105px",
-   "uniques": 1
-  },
-  {
-   "count": 1,
-   "path": "/koua29/bruce-flipper-ordered/tree/main/Flipper_Bruce_Complete_White_By_anonimoKali/105px",
-   "title": "/tree/main/Flipper_Bruce_Complete_White_By_anonimoKali/105px",
-   "uniques": 1
   }
  ],
  "private": false,
  "referrers": [
   {
-   "count": 3,
+   "count": 4,
    "referrer": "github.com",
-   "uniques": 3
+   "uniques": 4
   },
   {
    "count": 2,
@@ -719,6 +731,12 @@
    "watchers": 0
   },
   "2026-12-05": {
+   "forks": 1,
+   "open_issues": 0,
+   "stars": 2,
+   "watchers": 0
+  },
+  "2026-12-06": {
    "forks": 1,
    "open_issues": 0,
    "stars": 2,
@@ -1475,6 +1493,12 @@
    "clones": 0,
    "view_uniques": 5,
    "views": 10
+  },
+  "2026-12-05": {
+   "clone_uniques": 1,
+   "clones": 1,
+   "view_uniques": 2,
+   "views": 34
   }
  },
  "url": "https://github.com/koua29/bruce-flipper-ordered"

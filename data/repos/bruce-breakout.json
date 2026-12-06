@@ -2,14 +2,20 @@
  "name": "bruce-breakout",
  "paths": [
   {
-   "count": 6,
+   "count": 9,
    "path": "/koua29/bruce-breakout",
    "title": "Overview",
-   "uniques": 4
+   "uniques": 6
   }
  ],
  "private": false,
- "referrers": [],
+ "referrers": [
+  {
+   "count": 1,
+   "referrer": "github.com",
+   "uniques": 1
+  }
+ ],
  "snapshots": {
   "2026-08-17": {
    "forks": 0,
@@ -666,6 +672,12 @@
    "watchers": 0
   },
   "2026-12-05": {
+   "forks": 0,
+   "open_issues": 0,
+   "stars": 2,
+   "watchers": 0
+  },
+  "2026-12-06": {
    "forks": 0,
    "open_issues": 0,
    "stars": 2,
@@ -1422,6 +1434,12 @@
    "clones": 0,
    "view_uniques": 0,
    "views": 0
+  },
+  "2026-12-05": {
+   "clone_uniques": 1,
+   "clones": 1,
+   "view_uniques": 2,
+   "views": 3
   }
  },
  "url": "https://github.com/koua29/bruce-breakout"

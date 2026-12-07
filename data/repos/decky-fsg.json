@@ -2,10 +2,10 @@
  "name": "decky-fsg",
  "paths": [
   {
-   "count": 6,
+   "count": 5,
    "path": "/koua29/decky-fsg",
    "title": "Overview",
-   "uniques": 4
+   "uniques": 3
   },
   {
    "count": 2,
@@ -528,6 +528,12 @@
    "watchers": 0
   },
   "2026-12-06": {
+   "forks": 1,
+   "open_issues": 1,
+   "stars": 4,
+   "watchers": 0
+  },
+  "2026-12-07": {
    "forks": 1,
    "open_issues": 1,
    "stars": 4,
@@ -1126,6 +1132,12 @@
   "2026-12-05": {
    "clone_uniques": 1,
    "clones": 1,
+   "view_uniques": 0,
+   "views": 0
+  },
+  "2026-12-06": {
+   "clone_uniques": 0,
+   "clones": 0,
    "view_uniques": 0,
    "views": 0
   }

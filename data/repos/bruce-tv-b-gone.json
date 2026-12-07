@@ -66,6 +66,11 @@
    "count": 1,
    "referrer": "Google",
    "uniques": 1
+  },
+  {
+   "count": 1,
+   "referrer": "search.brave.com",
+   "uniques": 1
   }
  ],
  "snapshots": {
@@ -730,6 +735,12 @@
    "watchers": 0
   },
   "2026-12-06": {
+   "forks": 0,
+   "open_issues": 0,
+   "stars": 7,
+   "watchers": 0
+  },
+  "2026-12-07": {
    "forks": 0,
    "open_issues": 0,
    "stars": 7,
@@ -1492,6 +1503,12 @@
    "clones": 1,
    "view_uniques": 2,
    "views": 9
+  },
+  "2026-12-06": {
+   "clone_uniques": 1,
+   "clones": 1,
+   "view_uniques": 1,
+   "views": 1
   }
  },
  "url": "https://github.com/koua29/bruce-tv-b-gone"

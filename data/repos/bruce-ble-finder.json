@@ -2,22 +2,22 @@
  "name": "bruce-ble-finder",
  "paths": [
   {
-   "count": 32,
+   "count": 29,
    "path": "/koua29/bruce-ble-finder",
    "title": "Overview",
-   "uniques": 19
+   "uniques": 18
   },
   {
-   "count": 12,
+   "count": 9,
    "path": "/koua29/bruce-ble-finder/blob/main/BLE Finder.js",
    "title": "/blob/main/BLE Finder.js",
-   "uniques": 7
+   "uniques": 6
   },
   {
-   "count": 3,
+   "count": 2,
    "path": "/koua29/bruce-ble-finder/tree/main/docs",
    "title": "/tree/main/docs",
-   "uniques": 3
+   "uniques": 2
   },
   {
    "count": 1,
@@ -59,9 +59,9 @@
  "private": false,
  "referrers": [
   {
-   "count": 18,
+   "count": 16,
    "referrer": "github.com",
-   "uniques": 12
+   "uniques": 11
   },
   {
    "count": 5,
@@ -747,6 +747,12 @@
    "watchers": 0
   },
   "2026-12-07": {
+   "forks": 0,
+   "open_issues": 0,
+   "stars": 9,
+   "watchers": 0
+  },
+  "2026-12-08": {
    "forks": 0,
    "open_issues": 0,
    "stars": 9,
@@ -1515,6 +1521,12 @@
    "clones": 0,
    "view_uniques": 2,
    "views": 2
+  },
+  "2026-12-07": {
+   "clone_uniques": 0,
+   "clones": 0,
+   "view_uniques": 0,
+   "views": 0
   }
  },
  "url": "https://github.com/koua29/bruce-ble-finder"

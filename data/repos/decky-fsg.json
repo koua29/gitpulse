@@ -549,6 +549,12 @@
    "open_issues": 1,
    "stars": 4,
    "watchers": 0
+  },
+  "2026-12-09": {
+   "forks": 1,
+   "open_issues": 1,
+   "stars": 4,
+   "watchers": 0
   }
  },
  "traffic": {
@@ -1157,6 +1163,12 @@
    "clones": 0,
    "view_uniques": 3,
    "views": 5
+  },
+  "2026-12-08": {
+   "clone_uniques": 0,
+   "clones": 0,
+   "view_uniques": 0,
+   "views": 0
   }
  },
  "url": "https://github.com/koua29/decky-fsg"

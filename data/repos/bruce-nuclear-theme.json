@@ -2,16 +2,10 @@
  "name": "bruce-nuclear-theme",
  "paths": [
   {
-   "count": 14,
+   "count": 13,
    "path": "/koua29/bruce-nuclear-theme",
    "title": "Overview",
-   "uniques": 11
-  },
-  {
-   "count": 2,
-   "path": "/koua29/bruce-nuclear-theme/tree/main/Nuclear_Terminal",
-   "title": "/tree/main/Nuclear_Terminal",
-   "uniques": 2
+   "uniques": 10
   },
   {
    "count": 1,
@@ -21,14 +15,14 @@
   },
   {
    "count": 1,
-   "path": "/koua29/bruce-nuclear-theme/tree/main/Nuclear_Terminal/140px",
-   "title": "/tree/main/Nuclear_Terminal/140px",
+   "path": "/koua29/bruce-nuclear-theme/tree/main/Nuclear_Terminal",
+   "title": "/tree/main/Nuclear_Terminal",
    "uniques": 1
   },
   {
    "count": 1,
-   "path": "/koua29/bruce-nuclear-theme/tree/main/Nuclear_Terminal/192px",
-   "title": "/tree/main/Nuclear_Terminal/192px",
+   "path": "/koua29/bruce-nuclear-theme/tree/main/Nuclear_Terminal/140px",
+   "title": "/tree/main/Nuclear_Terminal/140px",
    "uniques": 1
   }
  ],
@@ -671,6 +665,12 @@
    "watchers": 0
   },
   "2026-12-08": {
+   "forks": 0,
+   "open_issues": 0,
+   "stars": 3,
+   "watchers": 0
+  },
+  "2026-12-09": {
    "forks": 0,
    "open_issues": 0,
    "stars": 3,
@@ -1389,6 +1389,12 @@
   "2026-12-07": {
    "clone_uniques": 1,
    "clones": 2,
+   "view_uniques": 0,
+   "views": 0
+  },
+  "2026-12-08": {
+   "clone_uniques": 0,
+   "clones": 0,
    "view_uniques": 0,
    "views": 0
   }

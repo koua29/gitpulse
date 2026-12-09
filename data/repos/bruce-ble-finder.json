@@ -2,10 +2,10 @@
  "name": "bruce-ble-finder",
  "paths": [
   {
-   "count": 29,
+   "count": 26,
    "path": "/koua29/bruce-ble-finder",
    "title": "Overview",
-   "uniques": 18
+   "uniques": 21
   },
   {
    "count": 9,
@@ -23,18 +23,6 @@
    "count": 1,
    "path": "/koua29/bruce-ble-finder/blob/main/.gitignore",
    "title": "/blob/main/.gitignore",
-   "uniques": 1
-  },
-  {
-   "count": 1,
-   "path": "/koua29/bruce-ble-finder/blob/main/docs/hero.jpg",
-   "title": "/blob/main/docs/hero.jpg",
-   "uniques": 1
-  },
-  {
-   "count": 1,
-   "path": "/koua29/bruce-ble-finder/blob/main/docs/radar.jpg",
-   "title": "/blob/main/docs/radar.jpg",
    "uniques": 1
   },
   {
@@ -59,12 +47,12 @@
  "private": false,
  "referrers": [
   {
-   "count": 16,
+   "count": 19,
    "referrer": "github.com",
-   "uniques": 11
+   "uniques": 14
   },
   {
-   "count": 5,
+   "count": 2,
    "referrer": "Google",
    "uniques": 2
   },
@@ -753,6 +741,12 @@
    "watchers": 0
   },
   "2026-12-08": {
+   "forks": 0,
+   "open_issues": 0,
+   "stars": 9,
+   "watchers": 0
+  },
+  "2026-12-09": {
    "forks": 0,
    "open_issues": 0,
    "stars": 9,
@@ -1527,6 +1521,12 @@
    "clones": 0,
    "view_uniques": 0,
    "views": 0
+  },
+  "2026-12-08": {
+   "clone_uniques": 0,
+   "clones": 0,
+   "view_uniques": 3,
+   "views": 3
   }
  },
  "url": "https://github.com/koua29/bruce-ble-finder"

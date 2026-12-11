@@ -2,16 +2,10 @@
  "name": "bruce-hud-themes",
  "paths": [
   {
-   "count": 21,
+   "count": 17,
    "path": "/koua29/bruce-hud-themes",
    "title": "Overview",
-   "uniques": 14
-  },
-  {
-   "count": 5,
-   "path": "/koua29/bruce-hud-themes/tree/main/White HUD",
-   "title": "/tree/main/White HUD",
-   "uniques": 3
+   "uniques": 12
   },
   {
    "count": 2,
@@ -20,36 +14,24 @@
    "uniques": 2
   },
   {
+   "count": 2,
+   "path": "/koua29/bruce-hud-themes/tree/main/White HUD",
+   "title": "/tree/main/White HUD",
+   "uniques": 2
+  },
+  {
    "count": 1,
    "path": "/koua29/bruce-hud-themes/blob/main/README.md",
    "title": "/blob/main/README.md",
-   "uniques": 1
-  },
-  {
-   "count": 1,
-   "path": "/koua29/bruce-hud-themes/blob/main/docs/white.png",
-   "title": "/blob/main/docs/white.png",
-   "uniques": 1
-  },
-  {
-   "count": 1,
-   "path": "/koua29/bruce-hud-themes/tree/main",
-   "title": "/tree/main",
-   "uniques": 1
-  },
-  {
-   "count": 1,
-   "path": "/koua29/bruce-hud-themes/upload/main",
-   "title": "/upload/main",
    "uniques": 1
   }
  ],
  "private": false,
  "referrers": [
   {
-   "count": 9,
+   "count": 6,
    "referrer": "github.com",
-   "uniques": 7
+   "uniques": 5
   },
   {
    "count": 3,
@@ -748,6 +730,12 @@
    "watchers": 0
   },
   "2026-12-10": {
+   "forks": 0,
+   "open_issues": 0,
+   "stars": 3,
+   "watchers": 0
+  },
+  "2026-12-11": {
    "forks": 0,
    "open_issues": 0,
    "stars": 3,
@@ -1528,6 +1516,12 @@
    "clones": 0,
    "view_uniques": 1,
    "views": 3
+  },
+  "2026-12-09": {
+   "clone_uniques": 2,
+   "clones": 2,
+   "view_uniques": 0,
+   "views": 0
   }
  },
  "url": "https://github.com/koua29/bruce-hud-themes"

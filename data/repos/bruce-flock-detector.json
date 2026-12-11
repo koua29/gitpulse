@@ -2,7 +2,7 @@
  "name": "bruce-flock-detector",
  "paths": [
   {
-   "count": 37,
+   "count": 40,
    "path": "/koua29/bruce-flock-detector",
    "title": "Overview",
    "uniques": 23
@@ -14,10 +14,10 @@
    "uniques": 7
   },
   {
-   "count": 5,
+   "count": 4,
    "path": "/koua29/bruce-flock-detector/blob/main/README.md",
    "title": "/blob/main/README.md",
-   "uniques": 4
+   "uniques": 3
   },
   {
    "count": 3,
@@ -51,21 +51,21 @@
   },
   {
    "count": 1,
-   "path": "/koua29/bruce-flock-detector/blob/main/docs/ras.jpg",
-   "title": "/blob/main/docs/ras.jpg",
+   "path": "/koua29/bruce-flock-detector/blob/main/docs/ui-catalog.svg",
+   "title": "/blob/main/docs/ui-catalog.svg",
    "uniques": 1
   },
   {
    "count": 1,
-   "path": "/koua29/bruce-flock-detector/blob/main/docs/ui-catalog.svg",
-   "title": "/blob/main/docs/ui-catalog.svg",
+   "path": "/koua29/bruce-flock-detector/blob/main/sigs.json",
+   "title": "/blob/main/sigs.json",
    "uniques": 1
   }
  ],
  "private": false,
  "referrers": [
   {
-   "count": 21,
+   "count": 24,
    "referrer": "github.com",
    "uniques": 15
   },
@@ -771,6 +771,12 @@
    "watchers": 0
   },
   "2026-12-10": {
+   "forks": 1,
+   "open_issues": 0,
+   "stars": 25,
+   "watchers": 0
+  },
+  "2026-12-11": {
    "forks": 1,
    "open_issues": 0,
    "stars": 25,
@@ -1550,6 +1556,12 @@
    "clone_uniques": 2,
    "clones": 2,
    "view_uniques": 3,
+   "views": 3
+  },
+  "2026-12-09": {
+   "clone_uniques": 1,
+   "clones": 1,
+   "view_uniques": 2,
    "views": 3
   }
  },

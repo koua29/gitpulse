@@ -2,10 +2,10 @@
  "name": "bruce-nuclear-theme",
  "paths": [
   {
-   "count": 13,
+   "count": 12,
    "path": "/koua29/bruce-nuclear-theme",
    "title": "Overview",
-   "uniques": 10
+   "uniques": 9
   },
   {
    "count": 1,
@@ -29,9 +29,9 @@
  "private": false,
  "referrers": [
   {
-   "count": 9,
+   "count": 8,
    "referrer": "github.com",
-   "uniques": 7
+   "uniques": 6
   },
   {
    "count": 1,
@@ -677,6 +677,12 @@
    "watchers": 0
   },
   "2026-12-10": {
+   "forks": 0,
+   "open_issues": 0,
+   "stars": 3,
+   "watchers": 0
+  },
+  "2026-12-11": {
    "forks": 0,
    "open_issues": 0,
    "stars": 3,
@@ -1399,6 +1405,12 @@
    "views": 0
   },
   "2026-12-08": {
+   "clone_uniques": 0,
+   "clones": 0,
+   "view_uniques": 0,
+   "views": 0
+  },
+  "2026-12-09": {
    "clone_uniques": 0,
    "clones": 0,
    "view_uniques": 0,

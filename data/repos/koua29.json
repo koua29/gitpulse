@@ -1,21 +1,8 @@
 {
  "name": "koua29",
- "paths": [
-  {
-   "count": 1,
-   "path": "/koua29/koua29",
-   "title": "Overview",
-   "uniques": 1
-  }
- ],
+ "paths": [],
  "private": false,
- "referrers": [
-  {
-   "count": 1,
-   "referrer": "github.com",
-   "uniques": 1
-  }
- ],
+ "referrers": [],
  "snapshots": {
   "2026-08-18": {
    "forks": 0,
@@ -696,6 +683,12 @@
    "watchers": 0
   },
   "2026-12-10": {
+   "forks": 0,
+   "open_issues": 0,
+   "stars": 0,
+   "watchers": 0
+  },
+  "2026-12-11": {
    "forks": 0,
    "open_issues": 0,
    "stars": 0,
@@ -1462,6 +1455,12 @@
   "2026-12-08": {
    "clone_uniques": 9,
    "clones": 13,
+   "view_uniques": 0,
+   "views": 0
+  },
+  "2026-12-09": {
+   "clone_uniques": 10,
+   "clones": 14,
    "view_uniques": 0,
    "views": 0
   }

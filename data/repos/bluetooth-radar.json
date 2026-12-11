@@ -2,18 +2,29 @@
  "name": "bluetooth-radar",
  "paths": [
   {
-   "count": 3,
+   "count": 2,
    "path": "/koua29/bluetooth-radar",
    "title": "Overview",
-   "uniques": 3
+   "uniques": 2
+  },
+  {
+   "count": 1,
+   "path": "/koua29/bluetooth-radar/releases",
+   "title": "/releases",
+   "uniques": 1
   }
  ],
  "private": false,
  "referrers": [
   {
-   "count": 2,
+   "count": 1,
    "referrer": "github.com",
-   "uniques": 2
+   "uniques": 1
+  },
+  {
+   "count": 1,
+   "referrer": "search.brave.com",
+   "uniques": 1
   }
  ],
  "snapshots": {
@@ -702,6 +713,12 @@
    "watchers": 0
   },
   "2026-12-10": {
+   "forks": 0,
+   "open_issues": 0,
+   "stars": 0,
+   "watchers": 0
+  },
+  "2026-12-11": {
    "forks": 0,
    "open_issues": 0,
    "stars": 0,
@@ -1482,6 +1499,12 @@
    "clones": 1,
    "view_uniques": 0,
    "views": 0
+  },
+  "2026-12-09": {
+   "clone_uniques": 0,
+   "clones": 0,
+   "view_uniques": 1,
+   "views": 2
   }
  },
  "url": "https://github.com/koua29/bluetooth-radar"

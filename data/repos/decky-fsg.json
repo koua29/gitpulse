@@ -2,10 +2,10 @@
  "name": "decky-fsg",
  "paths": [
   {
-   "count": 8,
+   "count": 10,
    "path": "/koua29/decky-fsg",
    "title": "Overview",
-   "uniques": 5
+   "uniques": 7
   },
   {
    "count": 2,
@@ -16,6 +16,11 @@
  ],
  "private": false,
  "referrers": [
+  {
+   "count": 2,
+   "referrer": "deckyhub.com",
+   "uniques": 2
+  },
   {
    "count": 2,
    "referrer": "reddit.com",
@@ -557,6 +562,12 @@
    "watchers": 0
   },
   "2026-12-10": {
+   "forks": 1,
+   "open_issues": 1,
+   "stars": 4,
+   "watchers": 0
+  },
+  "2026-12-11": {
    "forks": 1,
    "open_issues": 1,
    "stars": 4,
@@ -1175,6 +1186,12 @@
    "clones": 0,
    "view_uniques": 0,
    "views": 0
+  },
+  "2026-12-09": {
+   "clone_uniques": 0,
+   "clones": 0,
+   "view_uniques": 2,
+   "views": 2
   }
  },
  "url": "https://github.com/koua29/decky-fsg"

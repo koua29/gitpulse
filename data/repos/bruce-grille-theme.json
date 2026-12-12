@@ -2,10 +2,10 @@
  "name": "bruce-grille-theme",
  "paths": [
   {
-   "count": 5,
+   "count": 4,
    "path": "/koua29/bruce-grille-theme",
    "title": "Overview",
-   "uniques": 5
+   "uniques": 4
   },
   {
    "count": 1,
@@ -26,11 +26,6 @@
    "count": 3,
    "referrer": "github.com",
    "uniques": 3
-  },
-  {
-   "count": 1,
-   "referrer": "search.brave.com",
-   "uniques": 1
   }
  ],
  "snapshots": {
@@ -665,6 +660,12 @@
    "watchers": 0
   },
   "2026-12-11": {
+   "forks": 0,
+   "open_issues": 0,
+   "stars": 2,
+   "watchers": 0
+  },
+  "2026-12-12": {
    "forks": 0,
    "open_issues": 0,
    "stars": 2,
@@ -1383,6 +1384,18 @@
   "2026-12-09": {
    "clone_uniques": 1,
    "clones": 1,
+   "view_uniques": 0,
+   "views": 0
+  },
+  "2026-12-10": {
+   "clone_uniques": 1,
+   "clones": 1,
+   "view_uniques": 0,
+   "views": 0
+  },
+  "2026-12-11": {
+   "clone_uniques": 0,
+   "clones": 0,
    "view_uniques": 0,
    "views": 0
   }

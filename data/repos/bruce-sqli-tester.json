@@ -2,18 +2,18 @@
  "name": "bruce-sqli-tester",
  "paths": [
   {
-   "count": 4,
+   "count": 7,
    "path": "/koua29/bruce-sqli-tester",
    "title": "Overview",
-   "uniques": 3
+   "uniques": 4
   }
  ],
  "private": false,
  "referrers": [
   {
-   "count": 4,
+   "count": 7,
    "referrer": "github.com",
-   "uniques": 3
+   "uniques": 4
   }
  ],
  "snapshots": {
@@ -708,6 +708,12 @@
    "watchers": 0
   },
   "2026-12-11": {
+   "forks": 0,
+   "open_issues": 0,
+   "stars": 7,
+   "watchers": 0
+  },
+  "2026-12-12": {
    "forks": 0,
    "open_issues": 0,
    "stars": 7,
@@ -1494,6 +1500,18 @@
    "clones": 1,
    "view_uniques": 0,
    "views": 0
+  },
+  "2026-12-10": {
+   "clone_uniques": 1,
+   "clones": 1,
+   "view_uniques": 1,
+   "views": 2
+  },
+  "2026-12-11": {
+   "clone_uniques": 1,
+   "clones": 1,
+   "view_uniques": 1,
+   "views": 1
   }
  },
  "url": "https://github.com/koua29/bruce-sqli-tester"

@@ -1,13 +1,6 @@
 {
  "name": "mt5-export-ticks",
- "paths": [
-  {
-   "count": 1,
-   "path": "/koua29/mt5-export-ticks/blob/main/ExportTicks.mq5",
-   "title": "/blob/main/ExportTicks.mq5",
-   "uniques": 1
-  }
- ],
+ "paths": [],
  "private": false,
  "referrers": [],
  "snapshots": {
@@ -702,6 +695,12 @@
    "watchers": 0
   },
   "2026-12-11": {
+   "forks": 0,
+   "open_issues": 0,
+   "stars": 0,
+   "watchers": 0
+  },
+  "2026-12-12": {
    "forks": 0,
    "open_issues": 0,
    "stars": 0,
@@ -1486,6 +1485,18 @@
   "2026-12-09": {
    "clone_uniques": 2,
    "clones": 3,
+   "view_uniques": 0,
+   "views": 0
+  },
+  "2026-12-10": {
+   "clone_uniques": 0,
+   "clones": 0,
+   "view_uniques": 0,
+   "views": 0
+  },
+  "2026-12-11": {
+   "clone_uniques": 0,
+   "clones": 0,
    "view_uniques": 0,
    "views": 0
   }

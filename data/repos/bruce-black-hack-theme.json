@@ -2,16 +2,10 @@
  "name": "bruce-black-hack-theme",
  "paths": [
   {
-   "count": 20,
+   "count": 19,
    "path": "/koua29/bruce-black-hack-theme",
    "title": "Overview",
    "uniques": 15
-  },
-  {
-   "count": 3,
-   "path": "/koua29/bruce-black-hack-theme/tree/2e7df9f484299e2c742fc85595159199e9d7adc9/Black_Hack",
-   "title": "/tree/2e7df9f484299e2c742fc85595159199e9d7adc9/Black_Hack",
-   "uniques": 1
   },
   {
    "count": 1,
@@ -39,44 +33,27 @@
   },
   {
    "count": 1,
-   "path": "/koua29/bruce-black-hack-theme/commit/2e7df9f484299e2c742fc85595159199e9d7adc9",
-   "title": "/commit/2e7df9f484299e2c742fc85595159199e9d7adc9",
+   "path": "/koua29/bruce-black-hack-theme/tree/2e7df9f484299e2c742fc85595159199e9d7adc9/Black_Hack",
+   "title": "/tree/2e7df9f484299e2c742fc85595159199e9d7adc9/Black_Hack",
    "uniques": 1
   },
   {
    "count": 1,
-   "path": "/koua29/bruce-black-hack-theme/tree/2e7df9f484299e2c742fc85595159199e9d7adc9",
-   "title": "/tree/2e7df9f484299e2c742fc85595159199e9d7adc9",
-   "uniques": 1
-  },
-  {
-   "count": 1,
-   "path": "/koua29/bruce-black-hack-theme/tree/2e7df9f484299e2c742fc85595159199e9d7adc9/Black_Hack/105px",
-   "title": "/tree/2e7df9f484299e2c742fc85595159199e9d7adc9/Black_Hack/105px",
-   "uniques": 1
-  },
-  {
-   "count": 1,
-   "path": "/koua29/bruce-black-hack-theme/tree/main",
-   "title": "/tree/main",
+   "path": "/koua29/bruce-black-hack-theme/tree/main/Black_Hack/105px",
+   "title": "/tree/main/Black_Hack/105px",
    "uniques": 1
   }
  ],
  "private": false,
  "referrers": [
   {
-   "count": 10,
+   "count": 12,
    "referrer": "github.com",
-   "uniques": 9
+   "uniques": 10
   },
   {
-   "count": 3,
+   "count": 2,
    "referrer": "search.brave.com",
-   "uniques": 2
-  },
-  {
-   "count": 1,
-   "referrer": "Bing",
    "uniques": 1
   },
   {
@@ -663,6 +640,12 @@
    "watchers": 0
   },
   "2026-12-11": {
+   "forks": 0,
+   "open_issues": 0,
+   "stars": 6,
+   "watchers": 0
+  },
+  "2026-12-12": {
    "forks": 0,
    "open_issues": 0,
    "stars": 6,
@@ -1329,6 +1312,18 @@
    "clones": 1,
    "view_uniques": 2,
    "views": 4
+  },
+  "2026-12-10": {
+   "clone_uniques": 1,
+   "clones": 1,
+   "view_uniques": 1,
+   "views": 1
+  },
+  "2026-12-11": {
+   "clone_uniques": 0,
+   "clones": 0,
+   "view_uniques": 1,
+   "views": 1
   }
  },
  "url": "https://github.com/koua29/bruce-black-hack-theme"

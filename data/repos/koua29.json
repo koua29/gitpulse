@@ -1,6 +1,13 @@
 {
  "name": "koua29",
- "paths": [],
+ "paths": [
+  {
+   "count": 1,
+   "path": "/koua29/koua29/blob/main/README.fr.md",
+   "title": "/blob/main/README.fr.md",
+   "uniques": 1
+  }
+ ],
  "private": false,
  "referrers": [],
  "snapshots": {
@@ -701,6 +708,12 @@
    "watchers": 0
   },
   "2026-12-13": {
+   "forks": 0,
+   "open_issues": 0,
+   "stars": 0,
+   "watchers": 0
+  },
+  "2026-12-15": {
    "forks": 0,
    "open_issues": 0,
    "stars": 0,
@@ -1487,6 +1500,18 @@
    "clones": 18,
    "view_uniques": 0,
    "views": 0
+  },
+  "2026-12-12": {
+   "clone_uniques": 7,
+   "clones": 9,
+   "view_uniques": 0,
+   "views": 0
+  },
+  "2026-12-13": {
+   "clone_uniques": 10,
+   "clones": 18,
+   "view_uniques": 1,
+   "views": 1
   }
  },
  "url": "https://github.com/koua29/koua29"

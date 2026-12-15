@@ -2,28 +2,16 @@
  "name": "bruce-fallout-theme",
  "paths": [
   {
-   "count": 15,
+   "count": 9,
    "path": "/koua29/bruce-fallout-theme",
    "title": "Overview",
-   "uniques": 11
-  },
-  {
-   "count": 4,
-   "path": "/koua29/bruce-fallout-theme/blob/main/docs/hero.png",
-   "title": "/blob/main/docs/hero.png",
-   "uniques": 3
+   "uniques": 5
   },
   {
    "count": 3,
-   "path": "/koua29/bruce-fallout-theme/tree/main/Fallout_PipBoy",
-   "title": "/tree/main/Fallout_PipBoy",
-   "uniques": 3
-  },
-  {
-   "count": 1,
-   "path": "/koua29/bruce-fallout-theme/blob/main/Fallout_PipBoy/192px/Ble.png",
-   "title": "/blob/main/Fallout_PipBoy/192px/Ble.png",
-   "uniques": 1
+   "path": "/koua29/bruce-fallout-theme/blob/main/docs/hero.png",
+   "title": "/blob/main/docs/hero.png",
+   "uniques": 2
   },
   {
    "count": 1,
@@ -33,40 +21,17 @@
   },
   {
    "count": 1,
-   "path": "/koua29/bruce-fallout-theme/blob/main/Fallout_PipBoy/192px/Theme_Fallout_PipBoy.json",
-   "title": "/blob/main/Fallout_PipBoy/192px/Theme_Fallout_PipBoy.json",
-   "uniques": 1
-  },
-  {
-   "count": 1,
-   "path": "/koua29/bruce-fallout-theme/blob/main/Fallout_PipBoy/192px/Wifi.png",
-   "title": "/blob/main/Fallout_PipBoy/192px/Wifi.png",
-   "uniques": 1
-  },
-  {
-   "count": 1,
-   "path": "/koua29/bruce-fallout-theme/tree/main/Fallout_PipBoy/140px",
-   "title": "/tree/main/Fallout_PipBoy/140px",
-   "uniques": 1
-  },
-  {
-   "count": 1,
-   "path": "/koua29/bruce-fallout-theme/tree/main/Fallout_PipBoy/192px",
-   "title": "/tree/main/Fallout_PipBoy/192px",
+   "path": "/koua29/bruce-fallout-theme/tree/main/Fallout_PipBoy",
+   "title": "/tree/main/Fallout_PipBoy",
    "uniques": 1
   }
  ],
  "private": false,
  "referrers": [
   {
-   "count": 6,
+   "count": 5,
    "referrer": "github.com",
-   "uniques": 4
-  },
-  {
-   "count": 2,
-   "referrer": "bruce.computer",
-   "uniques": 2
+   "uniques": 3
   },
   {
    "count": 1,
@@ -733,6 +698,12 @@
    "forks": 0,
    "open_issues": 0,
    "stars": 6,
+   "watchers": 0
+  },
+  "2026-12-15": {
+   "forks": 0,
+   "open_issues": 0,
+   "stars": 5,
    "watchers": 0
   }
  },
@@ -1472,6 +1443,18 @@
   "2026-12-11": {
    "clone_uniques": 0,
    "clones": 0,
+   "view_uniques": 0,
+   "views": 0
+  },
+  "2026-12-12": {
+   "clone_uniques": 0,
+   "clones": 0,
+   "view_uniques": 0,
+   "views": 0
+  },
+  "2026-12-13": {
+   "clone_uniques": 1,
+   "clones": 4,
    "view_uniques": 0,
    "views": 0
   }

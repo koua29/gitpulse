@@ -2,34 +2,34 @@
  "name": "bruce-flock-detector",
  "paths": [
   {
-   "count": 42,
+   "count": 43,
    "path": "/koua29/bruce-flock-detector",
    "title": "Overview",
-   "uniques": 23
+   "uniques": 25
   },
   {
-   "count": 7,
+   "count": 5,
    "path": "/koua29/bruce-flock-detector/blob/main/Flock Detector.js",
    "title": "/blob/main/Flock Detector.js",
-   "uniques": 6
+   "uniques": 5
   },
   {
-   "count": 4,
+   "count": 5,
    "path": "/koua29/bruce-flock-detector/blob/main/README.md",
    "title": "/blob/main/README.md",
-   "uniques": 3
-  },
-  {
-   "count": 3,
-   "path": "/koua29/bruce-flock-detector/tree/main",
-   "title": "/tree/main",
-   "uniques": 2
+   "uniques": 4
   },
   {
    "count": 2,
    "path": "/koua29/bruce-flock-detector/tree/main/docs",
    "title": "/tree/main/docs",
    "uniques": 2
+  },
+  {
+   "count": 2,
+   "path": "/koua29/bruce-flock-detector/tree/main",
+   "title": "/tree/main",
+   "uniques": 1
   },
   {
    "count": 1,
@@ -73,11 +73,6 @@
    "count": 5,
    "referrer": "Google",
    "uniques": 3
-  },
-  {
-   "count": 1,
-   "referrer": "relatedrepos.com",
-   "uniques": 1
   },
   {
    "count": 1,
@@ -792,6 +787,12 @@
    "forks": 1,
    "open_issues": 0,
    "stars": 25,
+   "watchers": 0
+  },
+  "2026-12-15": {
+   "forks": 1,
+   "open_issues": 0,
+   "stars": 24,
    "watchers": 0
   }
  },
@@ -1587,6 +1588,18 @@
    "clones": 1,
    "view_uniques": 2,
    "views": 4
+  },
+  "2026-12-12": {
+   "clone_uniques": 1,
+   "clones": 1,
+   "view_uniques": 3,
+   "views": 5
+  },
+  "2026-12-13": {
+   "clone_uniques": 3,
+   "clones": 3,
+   "view_uniques": 2,
+   "views": 2
   }
  },
  "url": "https://github.com/koua29/bruce-flock-detector"

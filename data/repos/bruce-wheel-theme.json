@@ -2,16 +2,10 @@
  "name": "bruce-wheel-theme",
  "paths": [
   {
-   "count": 11,
+   "count": 9,
    "path": "/koua29/bruce-wheel-theme",
    "title": "Overview",
-   "uniques": 10
-  },
-  {
-   "count": 1,
-   "path": "/koua29/bruce-wheel-theme/blob/main/LICENSE",
-   "title": "/blob/main/LICENSE",
-   "uniques": 1
+   "uniques": 8
   },
   {
    "count": 1,
@@ -26,11 +20,6 @@
    "count": 5,
    "referrer": "github.com",
    "uniques": 5
-  },
-  {
-   "count": 1,
-   "referrer": "Google",
-   "uniques": 1
   }
  ],
  "snapshots": {
@@ -1557,6 +1546,18 @@
   "2026-12-13": {
    "clone_uniques": 3,
    "clones": 3,
+   "view_uniques": 0,
+   "views": 0
+  },
+  "2026-12-14": {
+   "clone_uniques": 3,
+   "clones": 3,
+   "view_uniques": 1,
+   "views": 1
+  },
+  "2026-12-15": {
+   "clone_uniques": 0,
+   "clones": 0,
    "view_uniques": 0,
    "views": 0
   }

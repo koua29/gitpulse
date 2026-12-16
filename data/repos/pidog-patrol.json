@@ -2,14 +2,19 @@
  "name": "pidog-patrol",
  "paths": [
   {
-   "count": 1,
+   "count": 3,
    "path": "/koua29/pidog-patrol",
    "title": "Overview",
-   "uniques": 1
+   "uniques": 2
   }
  ],
  "private": false,
  "referrers": [
+  {
+   "count": 2,
+   "referrer": "github.com",
+   "uniques": 1
+  },
   {
    "count": 1,
    "referrer": "forum.sunfounder.com",
@@ -1452,6 +1457,18 @@
    "clones": 0,
    "view_uniques": 1,
    "views": 1
+  },
+  "2026-12-14": {
+   "clone_uniques": 3,
+   "clones": 3,
+   "view_uniques": 1,
+   "views": 2
+  },
+  "2026-12-15": {
+   "clone_uniques": 0,
+   "clones": 0,
+   "view_uniques": 0,
+   "views": 0
   }
  },
  "url": "https://github.com/koua29/pidog-patrol"

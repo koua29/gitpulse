@@ -2,22 +2,22 @@
  "name": "bruce-lan-scanner",
  "paths": [
   {
-   "count": 10,
+   "count": 8,
    "path": "/koua29/bruce-lan-scanner",
    "title": "Overview",
-   "uniques": 9
-  },
-  {
-   "count": 2,
-   "path": "/koua29/bruce-lan-scanner/blob/main/Lan Scanner.js",
-   "title": "/blob/main/Lan Scanner.js",
-   "uniques": 2
+   "uniques": 8
   },
   {
    "count": 2,
    "path": "/koua29/bruce-lan-scanner/pulls",
    "title": "/pulls",
    "uniques": 2
+  },
+  {
+   "count": 1,
+   "path": "/koua29/bruce-lan-scanner/blob/main/Lan Scanner.js",
+   "title": "/blob/main/Lan Scanner.js",
+   "uniques": 1
   },
   {
    "count": 1,
@@ -29,9 +29,9 @@
  "private": false,
  "referrers": [
   {
-   "count": 7,
+   "count": 5,
    "referrer": "github.com",
-   "uniques": 6
+   "uniques": 5
   },
   {
    "count": 1,
@@ -761,6 +761,12 @@
    "watchers": 0
   },
   "2026-12-17": {
+   "forks": 0,
+   "open_issues": 0,
+   "stars": 7,
+   "watchers": 0
+  },
+  "2026-12-18": {
    "forks": 0,
    "open_issues": 0,
    "stars": 7,
@@ -1587,6 +1593,12 @@
   "2026-12-16": {
    "clone_uniques": 2,
    "clones": 2,
+   "view_uniques": 0,
+   "views": 0
+  },
+  "2026-12-17": {
+   "clone_uniques": 1,
+   "clones": 1,
    "view_uniques": 0,
    "views": 0
   }

@@ -2,10 +2,10 @@
  "name": "bruce-lan-scanner",
  "paths": [
   {
-   "count": 8,
+   "count": 10,
    "path": "/koua29/bruce-lan-scanner",
    "title": "Overview",
-   "uniques": 8
+   "uniques": 9
   },
   {
    "count": 2,
@@ -24,14 +24,38 @@
    "path": "/koua29/bruce-lan-scanner/blob/main/README.md",
    "title": "/blob/main/README.md",
    "uniques": 1
+  },
+  {
+   "count": 1,
+   "path": "/koua29/bruce-lan-scanner/blob/main/docs/discovery.jpg",
+   "title": "/blob/main/docs/discovery.jpg",
+   "uniques": 1
+  },
+  {
+   "count": 1,
+   "path": "/koua29/bruce-lan-scanner/blob/main/docs/hero.jpg",
+   "title": "/blob/main/docs/hero.jpg",
+   "uniques": 1
+  },
+  {
+   "count": 1,
+   "path": "/koua29/bruce-lan-scanner/blob/main/docs/port-result.jpg",
+   "title": "/blob/main/docs/port-result.jpg",
+   "uniques": 1
+  },
+  {
+   "count": 1,
+   "path": "/koua29/bruce-lan-scanner/blob/main/docs/scanning.jpg",
+   "title": "/blob/main/docs/scanning.jpg",
+   "uniques": 1
   }
  ],
  "private": false,
  "referrers": [
   {
-   "count": 5,
+   "count": 7,
    "referrer": "github.com",
-   "uniques": 5
+   "uniques": 6
   },
   {
    "count": 1,
@@ -767,6 +791,12 @@
    "watchers": 0
   },
   "2026-12-18": {
+   "forks": 0,
+   "open_issues": 0,
+   "stars": 7,
+   "watchers": 0
+  },
+  "2026-12-19": {
    "forks": 0,
    "open_issues": 0,
    "stars": 7,
@@ -1601,6 +1631,12 @@
    "clones": 1,
    "view_uniques": 0,
    "views": 0
+  },
+  "2026-12-18": {
+   "clone_uniques": 0,
+   "clones": 0,
+   "view_uniques": 2,
+   "views": 7
   }
  },
  "url": "https://github.com/koua29/bruce-lan-scanner"

@@ -2,22 +2,40 @@
  "name": "bruce-ble-finder",
  "paths": [
   {
-   "count": 27,
+   "count": 24,
    "path": "/koua29/bruce-ble-finder",
    "title": "Overview",
-   "uniques": 21
+   "uniques": 18
   },
   {
-   "count": 4,
+   "count": 3,
    "path": "/koua29/bruce-ble-finder/blob/main/BLE Finder.js",
    "title": "/blob/main/BLE Finder.js",
-   "uniques": 4
+   "uniques": 3
   },
   {
    "count": 2,
-   "path": "/koua29/bruce-ble-finder/tree/main/docs",
-   "title": "/tree/main/docs",
-   "uniques": 2
+   "path": "/koua29/bruce-ble-finder/blob/main/docs/hero.jpg",
+   "title": "/blob/main/docs/hero.jpg",
+   "uniques": 1
+  },
+  {
+   "count": 2,
+   "path": "/koua29/bruce-ble-finder/blob/main/docs/radar.jpg",
+   "title": "/blob/main/docs/radar.jpg",
+   "uniques": 1
+  },
+  {
+   "count": 2,
+   "path": "/koua29/bruce-ble-finder/blob/main/docs/search.jpg",
+   "title": "/blob/main/docs/search.jpg",
+   "uniques": 1
+  },
+  {
+   "count": 2,
+   "path": "/koua29/bruce-ble-finder/blob/main/docs/searching.jpg",
+   "title": "/blob/main/docs/searching.jpg",
+   "uniques": 1
   },
   {
    "count": 2,
@@ -42,12 +60,6 @@
    "path": "/koua29/bruce-ble-finder/blob/main/README.fr.md",
    "title": "/blob/main/README.fr.md",
    "uniques": 1
-  },
-  {
-   "count": 1,
-   "path": "/koua29/bruce-ble-finder/blob/main/README.md",
-   "title": "/blob/main/README.md",
-   "uniques": 1
   }
  ],
  "private": false,
@@ -55,16 +67,11 @@
   {
    "count": 19,
    "referrer": "github.com",
-   "uniques": 15
+   "uniques": 14
   },
   {
    "count": 1,
    "referrer": "Bing",
-   "uniques": 1
-  },
-  {
-   "count": 1,
-   "referrer": "Google",
    "uniques": 1
   },
   {
@@ -801,6 +808,12 @@
    "watchers": 0
   },
   "2026-12-18": {
+   "forks": 0,
+   "open_issues": 0,
+   "stars": 8,
+   "watchers": 0
+  },
+  "2026-12-19": {
    "forks": 0,
    "open_issues": 0,
    "stars": 8,
@@ -1635,6 +1648,12 @@
    "clones": 0,
    "view_uniques": 2,
    "views": 2
+  },
+  "2026-12-18": {
+   "clone_uniques": 0,
+   "clones": 0,
+   "view_uniques": 2,
+   "views": 12
   }
  },
  "url": "https://github.com/koua29/bruce-ble-finder"

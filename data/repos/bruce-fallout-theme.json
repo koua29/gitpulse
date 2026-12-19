@@ -3,50 +3,33 @@
  "paths": [
   {
    "count": 6,
-   "path": "/koua29/bruce-fallout-theme",
-   "title": "Overview",
-   "uniques": 6
-  },
-  {
-   "count": 6,
    "path": "/koua29/bruce-fallout-theme/blob/main/docs/hero.png",
    "title": "/blob/main/docs/hero.png",
    "uniques": 5
   },
   {
-   "count": 1,
-   "path": "/koua29/bruce-fallout-theme/blob/main/Fallout_PipBoy/192px/Fm.png",
-   "title": "/blob/main/Fallout_PipBoy/192px/Fm.png",
-   "uniques": 1
+   "count": 5,
+   "path": "/koua29/bruce-fallout-theme",
+   "title": "Overview",
+   "uniques": 5
   },
   {
    "count": 1,
    "path": "/koua29/bruce-fallout-theme/issues",
    "title": "/issues",
    "uniques": 1
-  },
-  {
-   "count": 1,
-   "path": "/koua29/bruce-fallout-theme/tree/main/Fallout_PipBoy",
-   "title": "/tree/main/Fallout_PipBoy",
-   "uniques": 1
   }
  ],
  "private": false,
  "referrers": [
   {
-   "count": 3,
+   "count": 4,
    "referrer": "github.com",
-   "uniques": 3
+   "uniques": 4
   },
   {
    "count": 1,
    "referrer": "Bing",
-   "uniques": 1
-  },
-  {
-   "count": 1,
-   "referrer": "DuckDuckGo",
    "uniques": 1
   }
  ],
@@ -730,6 +713,12 @@
    "watchers": 0
   },
   "2026-12-18": {
+   "forks": 0,
+   "open_issues": 0,
+   "stars": 5,
+   "watchers": 0
+  },
+  "2026-12-19": {
    "forks": 0,
    "open_issues": 0,
    "stars": 5,
@@ -1510,6 +1499,12 @@
    "clones": 1,
    "view_uniques": 2,
    "views": 2
+  },
+  "2026-12-18": {
+   "clone_uniques": 2,
+   "clones": 2,
+   "view_uniques": 1,
+   "views": 1
   }
  },
  "url": "https://github.com/koua29/bruce-fallout-theme"

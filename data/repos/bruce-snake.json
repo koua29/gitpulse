@@ -6,10 +6,21 @@
    "path": "/koua29/bruce-snake",
    "title": "Overview",
    "uniques": 3
+  },
+  {
+   "count": 2,
+   "path": "/koua29/bruce-snake/commits/main",
+   "title": "/commits/main",
+   "uniques": 1
   }
  ],
  "private": false,
  "referrers": [
+  {
+   "count": 2,
+   "referrer": "Google",
+   "uniques": 1
+  },
   {
    "count": 1,
    "referrer": "github.com",
@@ -750,6 +761,12 @@
    "watchers": 0
   },
   "2026-12-19": {
+   "forks": 0,
+   "open_issues": 0,
+   "stars": 0,
+   "watchers": 0
+  },
+  "2026-12-20": {
    "forks": 0,
    "open_issues": 0,
    "stars": 0,
@@ -1590,6 +1607,12 @@
    "clones": 0,
    "view_uniques": 0,
    "views": 0
+  },
+  "2026-12-19": {
+   "clone_uniques": 0,
+   "clones": 0,
+   "view_uniques": 1,
+   "views": 3
   }
  },
  "url": "https://github.com/koua29/bruce-snake"

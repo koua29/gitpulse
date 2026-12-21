@@ -2,10 +2,10 @@
  "name": "bruce-fallout-theme",
  "paths": [
   {
-   "count": 14,
+   "count": 18,
    "path": "/koua29/bruce-fallout-theme",
    "title": "Overview",
-   "uniques": 7
+   "uniques": 10
   },
   {
    "count": 6,
@@ -18,14 +18,31 @@
    "path": "/koua29/bruce-fallout-theme/issues",
    "title": "/issues",
    "uniques": 1
+  },
+  {
+   "count": 1,
+   "path": "/koua29/bruce-fallout-theme/tree/main/Fallout_PipBoy",
+   "title": "/tree/main/Fallout_PipBoy",
+   "uniques": 1
+  },
+  {
+   "count": 1,
+   "path": "/koua29/bruce-fallout-theme/tree/main/Fallout_PipBoy/140px",
+   "title": "/tree/main/Fallout_PipBoy/140px",
+   "uniques": 1
   }
  ],
  "private": false,
  "referrers": [
   {
-   "count": 6,
+   "count": 7,
    "referrer": "github.com",
-   "uniques": 5
+   "uniques": 6
+  },
+  {
+   "count": 3,
+   "referrer": "bruce.computer",
+   "uniques": 2
   },
   {
    "count": 1,
@@ -725,6 +742,12 @@
    "watchers": 0
   },
   "2026-12-20": {
+   "forks": 0,
+   "open_issues": 0,
+   "stars": 5,
+   "watchers": 0
+  },
+  "2026-12-21": {
    "forks": 0,
    "open_issues": 0,
    "stars": 5,
@@ -1517,6 +1540,12 @@
    "clones": 0,
    "view_uniques": 3,
    "views": 9
+  },
+  "2026-12-20": {
+   "clone_uniques": 2,
+   "clones": 2,
+   "view_uniques": 3,
+   "views": 6
   }
  },
  "url": "https://github.com/koua29/bruce-fallout-theme"

@@ -2,10 +2,10 @@
  "name": "ollama-image-studio",
  "paths": [
   {
-   "count": 6,
+   "count": 4,
    "path": "/koua29/ollama-image-studio",
    "title": "Overview",
-   "uniques": 6
+   "uniques": 4
   },
   {
    "count": 1,
@@ -768,6 +768,12 @@
    "watchers": 0
   },
   "2026-12-20": {
+   "forks": 1,
+   "open_issues": 0,
+   "stars": 1,
+   "watchers": 0
+  },
+  "2026-12-21": {
    "forks": 1,
    "open_issues": 0,
    "stars": 1,
@@ -1612,6 +1618,12 @@
   "2026-12-19": {
    "clone_uniques": 2,
    "clones": 2,
+   "view_uniques": 0,
+   "views": 0
+  },
+  "2026-12-20": {
+   "clone_uniques": 1,
+   "clones": 1,
    "view_uniques": 0,
    "views": 0
   }

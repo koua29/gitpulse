@@ -2,10 +2,16 @@
  "name": "bruce-flipper-ordered",
  "paths": [
   {
-   "count": 4,
+   "count": 6,
    "path": "/koua29/bruce-flipper-ordered",
    "title": "Overview",
-   "uniques": 3
+   "uniques": 5
+  },
+  {
+   "count": 2,
+   "path": "/koua29/bruce-flipper-ordered/blob/main/docs/variants.png",
+   "title": "/blob/main/docs/variants.png",
+   "uniques": 2
   },
   {
    "count": 1,
@@ -29,12 +35,6 @@
    "count": 1,
    "path": "/koua29/bruce-flipper-ordered/pulls",
    "title": "/pulls",
-   "uniques": 1
-  },
-  {
-   "count": 1,
-   "path": "/koua29/bruce-flipper-ordered/tree/main",
-   "title": "/tree/main",
    "uniques": 1
   },
   {
@@ -67,6 +67,11 @@
   {
    "count": 1,
    "referrer": "github.com",
+   "uniques": 1
+  },
+  {
+   "count": 1,
+   "referrer": "yandex.ru",
    "uniques": 1
   }
  ],
@@ -810,6 +815,12 @@
    "watchers": 0
   },
   "2026-12-20": {
+   "forks": 1,
+   "open_issues": 0,
+   "stars": 1,
+   "watchers": 0
+  },
+  "2026-12-21": {
    "forks": 1,
    "open_issues": 0,
    "stars": 1,
@@ -1656,6 +1667,12 @@
    "clones": 0,
    "view_uniques": 0,
    "views": 0
+  },
+  "2026-12-20": {
+   "clone_uniques": 0,
+   "clones": 0,
+   "view_uniques": 3,
+   "views": 4
   }
  },
  "url": "https://github.com/koua29/bruce-flipper-ordered"

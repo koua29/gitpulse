@@ -2,10 +2,16 @@
  "name": "wifi-auditor",
  "paths": [
   {
-   "count": 4,
+   "count": 6,
    "path": "/koua29/wifi-auditor",
    "title": "Overview",
-   "uniques": 4
+   "uniques": 6
+  },
+  {
+   "count": 1,
+   "path": "/koua29/wifi-auditor/blob/main/docs/webui.png",
+   "title": "/blob/main/docs/webui.png",
+   "uniques": 1
   },
   {
    "count": 1,
@@ -17,9 +23,9 @@
  "private": false,
  "referrers": [
   {
-   "count": 2,
+   "count": 4,
    "referrer": "github.com",
-   "uniques": 2
+   "uniques": 4
   },
   {
    "count": 1,
@@ -711,6 +717,12 @@
    "watchers": 0
   },
   "2026-12-20": {
+   "forks": 0,
+   "open_issues": 0,
+   "stars": 4,
+   "watchers": 0
+  },
+  "2026-12-21": {
    "forks": 0,
    "open_issues": 0,
    "stars": 4,
@@ -1485,6 +1497,12 @@
    "clones": 1,
    "view_uniques": 0,
    "views": 0
+  },
+  "2026-12-20": {
+   "clone_uniques": 3,
+   "clones": 4,
+   "view_uniques": 2,
+   "views": 3
   }
  },
  "url": "https://github.com/koua29/wifi-auditor"

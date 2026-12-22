@@ -1,9 +1,9 @@
 {
  "user": "koua29",
- "generated": "2026-12-21T15:32:45Z",
+ "generated": "2026-12-22T14:10:11Z",
  "kpi": {
   "repos": 40,
-  "views14": 351,
+  "views14": 350,
   "stars": 97,
   "forks": 5,
   "followers": 10
@@ -995,6 +995,13 @@
    "view_uniques": 25,
    "clones": 79,
    "clone_uniques": 59
+  },
+  {
+   "date": "2026-12-21",
+   "views": 13,
+   "view_uniques": 8,
+   "clones": 123,
+   "clone_uniques": 103
   }
  ],
  "stars_series": [
@@ -1870,6 +1877,13 @@
    "date": "2026-12-21",
    "followers": 10,
    "public_repos": 40,
+   "total_forks": 5,
+   "total_stars": 97
+  },
+  {
+   "date": "2026-12-22",
+   "followers": 10,
+   "public_repos": 40,
    "total_stars": 97,
    "total_forks": 5
   }
@@ -1880,7 +1894,7 @@
    "private": false,
    "stars": 8,
    "forks": 0,
-   "views14": 38,
+   "views14": 35,
    "url": "https://github.com/koua29/bruce-ble-finder"
   },
   {
@@ -1888,7 +1902,7 @@
    "private": false,
    "stars": 25,
    "forks": 1,
-   "views14": 37,
+   "views14": 35,
    "url": "https://github.com/koua29/bruce-flock-detector"
   },
   {
@@ -1912,7 +1926,7 @@
    "private": false,
    "stars": 6,
    "forks": 0,
-   "views14": 20,
+   "views14": 19,
    "url": "https://github.com/koua29/bruce-sqli-tester"
   },
   {
@@ -1920,16 +1934,8 @@
    "private": false,
    "stars": 6,
    "forks": 0,
-   "views14": 18,
-   "url": "https://github.com/koua29/bruce-tv-b-gone"
-  },
-  {
-   "name": "bruce-lan-scanner",
-   "private": false,
-   "stars": 7,
-   "forks": 0,
    "views14": 17,
-   "url": "https://github.com/koua29/bruce-lan-scanner"
+   "url": "https://github.com/koua29/bruce-tv-b-gone"
   },
   {
    "name": "bruce-black-hack-theme",
@@ -1948,6 +1954,14 @@
    "url": "https://github.com/koua29/bruce-flipper-ordered"
   },
   {
+   "name": "bruce-lan-scanner",
+   "private": false,
+   "stars": 7,
+   "forks": 0,
+   "views14": 16,
+   "url": "https://github.com/koua29/bruce-lan-scanner"
+  },
+  {
    "name": "bruce-hacker-theme",
    "private": false,
    "stars": 1,
@@ -1960,7 +1974,7 @@
    "private": false,
    "stars": 3,
    "forks": 0,
-   "views14": 12,
+   "views14": 15,
    "url": "https://github.com/koua29/bruce-launcher"
   },
   {
@@ -1968,7 +1982,7 @@
    "private": false,
    "stars": 4,
    "forks": 1,
-   "views14": 12,
+   "views14": 14,
    "url": "https://github.com/koua29/decky-fsg"
   },
   {
@@ -1996,20 +2010,20 @@
    "url": "https://github.com/koua29/bruce-ssid-safari"
   },
   {
+   "name": "resiliometre",
+   "private": false,
+   "stars": 0,
+   "forks": 0,
+   "views14": 8,
+   "url": "https://github.com/koua29/resiliometre"
+  },
+  {
    "name": "bruce-wheel-theme",
    "private": false,
    "stars": 5,
    "forks": 0,
-   "views14": 8,
-   "url": "https://github.com/koua29/bruce-wheel-theme"
-  },
-  {
-   "name": "bruce-hud-themes",
-   "private": false,
-   "stars": 2,
-   "forks": 0,
    "views14": 7,
-   "url": "https://github.com/koua29/bruce-hud-themes"
+   "url": "https://github.com/koua29/bruce-wheel-theme"
   },
   {
    "name": "pidog-voice",
@@ -2050,6 +2064,14 @@
    "forks": 0,
    "views14": 5,
    "url": "https://github.com/koua29/bruce-snake"
+  },
+  {
+   "name": "bruce-hud-themes",
+   "private": false,
+   "stars": 2,
+   "forks": 0,
+   "views14": 4,
+   "url": "https://github.com/koua29/bruce-hud-themes"
   },
   {
    "name": "bluetooth-radar",
@@ -2106,14 +2128,6 @@
    "forks": 0,
    "views14": 2,
    "url": "https://github.com/koua29/bruce-bubble-pop"
-  },
-  {
-   "name": "resiliometre",
-   "private": false,
-   "stars": 0,
-   "forks": 0,
-   "views14": 2,
-   "url": "https://github.com/koua29/resiliometre"
   },
   {
    "name": "bruce-grille-theme",
@@ -2199,23 +2213,13 @@
  "referrers": [
   {
    "referrer": "github.com",
-   "count": 141,
-   "uniques": 119
+   "count": 145,
+   "uniques": 121
   },
   {
    "referrer": "Bing",
-   "count": 10,
-   "uniques": 8
-  },
-  {
-   "referrer": "Google",
-   "count": 4,
-   "uniques": 3
-  },
-  {
-   "referrer": "DuckDuckGo",
-   "count": 4,
-   "uniques": 3
+   "count": 11,
+   "uniques": 9
   },
   {
    "referrer": "search.brave.com",
@@ -2234,6 +2238,16 @@
   },
   {
    "referrer": "yandex.ru",
+   "count": 2,
+   "uniques": 2
+  },
+  {
+   "referrer": "Google",
+   "count": 2,
+   "uniques": 1
+  },
+  {
+   "referrer": "DuckDuckGo",
    "count": 2,
    "uniques": 2
   },

@@ -2,10 +2,16 @@
  "name": "decky-fsg",
  "paths": [
   {
-   "count": 16,
+   "count": 12,
    "path": "/koua29/decky-fsg",
    "title": "Overview",
-   "uniques": 14
+   "uniques": 12
+  },
+  {
+   "count": 1,
+   "path": "/koua29/decky-fsg/releases/tag/v0.3.1",
+   "title": "/releases/tag/v0.3.1",
+   "uniques": 1
   },
   {
    "count": 1,
@@ -29,11 +35,6 @@
   {
    "count": 1,
    "referrer": "Bing",
-   "uniques": 1
-  },
-  {
-   "count": 1,
-   "referrer": "Google",
    "uniques": 1
   }
  ],
@@ -627,6 +628,12 @@
    "watchers": 0
   },
   "2026-12-21": {
+   "forks": 1,
+   "open_issues": 1,
+   "stars": 4,
+   "watchers": 0
+  },
+  "2026-12-22": {
    "forks": 1,
    "open_issues": 1,
    "stars": 4,
@@ -1317,6 +1324,12 @@
    "clones": 0,
    "view_uniques": 0,
    "views": 0
+  },
+  "2026-12-21": {
+   "clone_uniques": 2,
+   "clones": 3,
+   "view_uniques": 2,
+   "views": 2
   }
  },
  "url": "https://github.com/koua29/decky-fsg"

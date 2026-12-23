@@ -1,9 +1,9 @@
 {
  "user": "koua29",
- "generated": "2026-12-22T14:10:11Z",
+ "generated": "2026-12-23T13:55:23Z",
  "kpi": {
   "repos": 40,
-  "views14": 350,
+  "views14": 339,
   "stars": 97,
   "forks": 5,
   "followers": 10
@@ -1002,6 +1002,13 @@
    "view_uniques": 8,
    "clones": 123,
    "clone_uniques": 103
+  },
+  {
+   "date": "2026-12-22",
+   "views": 13,
+   "view_uniques": 9,
+   "clones": 70,
+   "clone_uniques": 57
   }
  ],
  "stars_series": [
@@ -1884,33 +1891,40 @@
    "date": "2026-12-22",
    "followers": 10,
    "public_repos": 40,
+   "total_forks": 5,
+   "total_stars": 97
+  },
+  {
+   "date": "2026-12-23",
+   "followers": 10,
+   "public_repos": 40,
    "total_stars": 97,
    "total_forks": 5
   }
  ],
  "ranking": [
   {
-   "name": "bruce-ble-finder",
-   "private": false,
-   "stars": 8,
-   "forks": 0,
-   "views14": 35,
-   "url": "https://github.com/koua29/bruce-ble-finder"
-  },
-  {
    "name": "bruce-flock-detector",
    "private": false,
    "stars": 25,
    "forks": 1,
-   "views14": 35,
+   "views14": 40,
    "url": "https://github.com/koua29/bruce-flock-detector"
+  },
+  {
+   "name": "bruce-ble-finder",
+   "private": false,
+   "stars": 8,
+   "forks": 0,
+   "views14": 34,
+   "url": "https://github.com/koua29/bruce-ble-finder"
   },
   {
    "name": "bruce-fallout-theme",
    "private": false,
    "stars": 5,
    "forks": 0,
-   "views14": 27,
+   "views14": 28,
    "url": "https://github.com/koua29/bruce-fallout-theme"
   },
   {
@@ -1938,14 +1952,6 @@
    "url": "https://github.com/koua29/bruce-tv-b-gone"
   },
   {
-   "name": "bruce-black-hack-theme",
-   "private": false,
-   "stars": 5,
-   "forks": 0,
-   "views14": 16,
-   "url": "https://github.com/koua29/bruce-black-hack-theme"
-  },
-  {
    "name": "bruce-flipper-ordered",
    "private": false,
    "stars": 1,
@@ -1962,27 +1968,27 @@
    "url": "https://github.com/koua29/bruce-lan-scanner"
   },
   {
-   "name": "bruce-hacker-theme",
-   "private": false,
-   "stars": 1,
-   "forks": 0,
-   "views14": 15,
-   "url": "https://github.com/koua29/bruce-hacker-theme"
-  },
-  {
    "name": "bruce-launcher",
    "private": false,
    "stars": 3,
    "forks": 0,
-   "views14": 15,
+   "views14": 14,
    "url": "https://github.com/koua29/bruce-launcher"
+  },
+  {
+   "name": "bruce-black-hack-theme",
+   "private": false,
+   "stars": 5,
+   "forks": 0,
+   "views14": 13,
+   "url": "https://github.com/koua29/bruce-black-hack-theme"
   },
   {
    "name": "decky-fsg",
    "private": false,
    "stars": 4,
    "forks": 1,
-   "views14": 14,
+   "views14": 12,
    "url": "https://github.com/koua29/decky-fsg"
   },
   {
@@ -2006,7 +2012,7 @@
    "private": false,
    "stars": 5,
    "forks": 0,
-   "views14": 9,
+   "views14": 8,
    "url": "https://github.com/koua29/bruce-ssid-safari"
   },
   {
@@ -2016,6 +2022,14 @@
    "forks": 0,
    "views14": 8,
    "url": "https://github.com/koua29/resiliometre"
+  },
+  {
+   "name": "bruce-hacker-theme",
+   "private": false,
+   "stars": 1,
+   "forks": 0,
+   "views14": 7,
+   "url": "https://github.com/koua29/bruce-hacker-theme"
   },
   {
    "name": "bruce-wheel-theme",
@@ -2058,14 +2072,6 @@
    "url": "https://github.com/koua29/ollama-image-studio"
   },
   {
-   "name": "bruce-snake",
-   "private": false,
-   "stars": 0,
-   "forks": 0,
-   "views14": 5,
-   "url": "https://github.com/koua29/bruce-snake"
-  },
-  {
    "name": "bruce-hud-themes",
    "private": false,
    "stars": 2,
@@ -2074,12 +2080,12 @@
    "url": "https://github.com/koua29/bruce-hud-themes"
   },
   {
-   "name": "bluetooth-radar",
+   "name": "bruce-snake",
    "private": false,
    "stars": 0,
    "forks": 0,
-   "views14": 3,
-   "url": "https://github.com/koua29/bluetooth-radar"
+   "views14": 4,
+   "url": "https://github.com/koua29/bruce-snake"
   },
   {
    "name": "bruce-baby-theme",
@@ -2088,6 +2094,14 @@
    "forks": 0,
    "views14": 3,
    "url": "https://github.com/koua29/bruce-baby-theme"
+  },
+  {
+   "name": "bruce-breakout",
+   "private": false,
+   "stars": 1,
+   "forks": 0,
+   "views14": 3,
+   "url": "https://github.com/koua29/bruce-breakout"
   },
   {
    "name": "bruce-spiderman-theme",
@@ -2114,20 +2128,20 @@
    "url": "https://github.com/koua29/savewaypoint"
   },
   {
-   "name": "bruce-breakout",
-   "private": false,
-   "stars": 1,
-   "forks": 0,
-   "views14": 2,
-   "url": "https://github.com/koua29/bruce-breakout"
-  },
-  {
    "name": "bruce-bubble-pop",
    "private": false,
    "stars": 0,
    "forks": 0,
    "views14": 2,
    "url": "https://github.com/koua29/bruce-bubble-pop"
+  },
+  {
+   "name": "bluetooth-radar",
+   "private": false,
+   "stars": 0,
+   "forks": 0,
+   "views14": 1,
+   "url": "https://github.com/koua29/bluetooth-radar"
   },
   {
    "name": "bruce-grille-theme",
@@ -2160,6 +2174,14 @@
    "forks": 0,
    "views14": 1,
    "url": "https://github.com/koua29/koua29"
+  },
+  {
+   "name": "mt5-export-ticks",
+   "private": false,
+   "stars": 0,
+   "forks": 0,
+   "views14": 1,
+   "url": "https://github.com/koua29/mt5-export-ticks"
   },
   {
    "name": "pidog-energy",
@@ -2200,34 +2222,31 @@
    "forks": 0,
    "views14": 0,
    "url": "https://github.com/koua29/leboncoin-mcp"
-  },
-  {
-   "name": "mt5-export-ticks",
-   "private": false,
-   "stars": 0,
-   "forks": 0,
-   "views14": 0,
-   "url": "https://github.com/koua29/mt5-export-ticks"
   }
  ],
  "referrers": [
   {
    "referrer": "github.com",
-   "count": 145,
-   "uniques": 121
+   "count": 140,
+   "uniques": 116
   },
   {
    "referrer": "Bing",
-   "count": 11,
+   "count": 12,
    "uniques": 9
   },
   {
    "referrer": "search.brave.com",
-   "count": 3,
-   "uniques": 3
+   "count": 4,
+   "uniques": 4
   },
   {
    "referrer": "bruce.computer",
+   "count": 3,
+   "uniques": 2
+  },
+  {
+   "referrer": "Google",
    "count": 3,
    "uniques": 2
   },
@@ -2240,11 +2259,6 @@
    "referrer": "yandex.ru",
    "count": 2,
    "uniques": 2
-  },
-  {
-   "referrer": "Google",
-   "count": 2,
-   "uniques": 1
   },
   {
    "referrer": "DuckDuckGo",

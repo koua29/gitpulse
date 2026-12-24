@@ -2,15 +2,27 @@
  "name": "bruce-snake",
  "paths": [
   {
-   "count": 3,
+   "count": 5,
    "path": "/koua29/bruce-snake",
    "title": "Overview",
-   "uniques": 3
+   "uniques": 4
   },
   {
    "count": 2,
    "path": "/koua29/bruce-snake/commits/main",
    "title": "/commits/main",
+   "uniques": 1
+  },
+  {
+   "count": 1,
+   "path": "/koua29/bruce-snake/blob/main/Snake.js",
+   "title": "/blob/main/Snake.js",
+   "uniques": 1
+  },
+  {
+   "count": 1,
+   "path": "/koua29/bruce-snake/tree/3282c3259527e91fd19af9f76e4752f3a6cf5b97",
+   "title": "/tree/3282c3259527e91fd19af9f76e4752f3a6cf5b97",
    "uniques": 1
   }
  ],
@@ -785,6 +797,12 @@
    "watchers": 0
   },
   "2026-12-23": {
+   "forks": 0,
+   "open_issues": 0,
+   "stars": 0,
+   "watchers": 0
+  },
+  "2026-12-24": {
    "forks": 0,
    "open_issues": 0,
    "stars": 0,
@@ -1649,6 +1667,12 @@
    "clones": 2,
    "view_uniques": 0,
    "views": 0
+  },
+  "2026-12-23": {
+   "clone_uniques": 0,
+   "clones": 0,
+   "view_uniques": 2,
+   "views": 5
   }
  },
  "url": "https://github.com/koua29/bruce-snake"

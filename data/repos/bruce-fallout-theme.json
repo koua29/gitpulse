@@ -2,16 +2,52 @@
  "name": "bruce-fallout-theme",
  "paths": [
   {
-   "count": 19,
+   "count": 21,
    "path": "/koua29/bruce-fallout-theme",
    "title": "Overview",
-   "uniques": 11
+   "uniques": 13
   },
   {
-   "count": 6,
+   "count": 3,
    "path": "/koua29/bruce-fallout-theme/blob/main/docs/hero.png",
    "title": "/blob/main/docs/hero.png",
-   "uniques": 5
+   "uniques": 3
+  },
+  {
+   "count": 2,
+   "path": "/koua29/bruce-fallout-theme/tree/main/Fallout_PipBoy",
+   "title": "/tree/main/Fallout_PipBoy",
+   "uniques": 2
+  },
+  {
+   "count": 1,
+   "path": "/koua29/bruce-fallout-theme/blob/main/Fallout_PipBoy/105px/Ble.png",
+   "title": "/blob/main/Fallout_PipBoy/105px/Ble.png",
+   "uniques": 1
+  },
+  {
+   "count": 1,
+   "path": "/koua29/bruce-fallout-theme/blob/main/Fallout_PipBoy/105px/Config.png",
+   "title": "/blob/main/Fallout_PipBoy/105px/Config.png",
+   "uniques": 1
+  },
+  {
+   "count": 1,
+   "path": "/koua29/bruce-fallout-theme/blob/main/Fallout_PipBoy/105px/Connect.png",
+   "title": "/blob/main/Fallout_PipBoy/105px/Connect.png",
+   "uniques": 1
+  },
+  {
+   "count": 1,
+   "path": "/koua29/bruce-fallout-theme/blob/main/Fallout_PipBoy/105px/Ir.png",
+   "title": "/blob/main/Fallout_PipBoy/105px/Ir.png",
+   "uniques": 1
+  },
+  {
+   "count": 1,
+   "path": "/koua29/bruce-fallout-theme/commit/8218ecd2e0020b15ba1d14a2a8f0c1bb37543615",
+   "title": "/commit/8218ecd2e0020b15ba1d14a2a8f0c1bb37543615",
+   "uniques": 1
   },
   {
    "count": 1,
@@ -21,14 +57,8 @@
   },
   {
    "count": 1,
-   "path": "/koua29/bruce-fallout-theme/tree/main/Fallout_PipBoy",
-   "title": "/tree/main/Fallout_PipBoy",
-   "uniques": 1
-  },
-  {
-   "count": 1,
-   "path": "/koua29/bruce-fallout-theme/tree/main/Fallout_PipBoy/140px",
-   "title": "/tree/main/Fallout_PipBoy/140px",
+   "path": "/koua29/bruce-fallout-theme/tree/main/Fallout_PipBoy/105px",
+   "title": "/tree/main/Fallout_PipBoy/105px",
    "uniques": 1
   }
  ],
@@ -40,9 +70,9 @@
    "uniques": 7
   },
   {
-   "count": 3,
+   "count": 5,
    "referrer": "bruce.computer",
-   "uniques": 2
+   "uniques": 4
   },
   {
    "count": 1,
@@ -766,6 +796,12 @@
    "watchers": 0
   },
   "2026-12-24": {
+   "forks": 0,
+   "open_issues": 0,
+   "stars": 5,
+   "watchers": 0
+  },
+  "2026-12-25": {
    "forks": 0,
    "open_issues": 0,
    "stars": 5,
@@ -1574,6 +1610,18 @@
   "2026-12-22": {
    "clone_uniques": 1,
    "clones": 1,
+   "view_uniques": 1,
+   "views": 1
+  },
+  "2026-12-23": {
+   "clone_uniques": 0,
+   "clones": 0,
+   "view_uniques": 1,
+   "views": 8
+  },
+  "2026-12-24": {
+   "clone_uniques": 3,
+   "clones": 3,
    "view_uniques": 1,
    "views": 1
   }

@@ -2,10 +2,10 @@
  "name": "bruce-snake",
  "paths": [
   {
-   "count": 5,
+   "count": 7,
    "path": "/koua29/bruce-snake",
    "title": "Overview",
-   "uniques": 4
+   "uniques": 5
   },
   {
    "count": 2,
@@ -24,10 +24,21 @@
    "path": "/koua29/bruce-snake/tree/3282c3259527e91fd19af9f76e4752f3a6cf5b97",
    "title": "/tree/3282c3259527e91fd19af9f76e4752f3a6cf5b97",
    "uniques": 1
+  },
+  {
+   "count": 1,
+   "path": "/koua29/bruce-snake/upload/main",
+   "title": "/upload/main",
+   "uniques": 1
   }
  ],
  "private": false,
  "referrers": [
+  {
+   "count": 2,
+   "referrer": "github.com",
+   "uniques": 2
+  },
   {
    "count": 2,
    "referrer": "Google",
@@ -35,7 +46,7 @@
   },
   {
    "count": 1,
-   "referrer": "github.com",
+   "referrer": "yandex.ru",
    "uniques": 1
   }
  ],
@@ -803,6 +814,12 @@
    "watchers": 0
   },
   "2026-12-24": {
+   "forks": 0,
+   "open_issues": 0,
+   "stars": 0,
+   "watchers": 0
+  },
+  "2026-12-25": {
    "forks": 0,
    "open_issues": 0,
    "stars": 0,
@@ -1673,6 +1690,12 @@
    "clones": 0,
    "view_uniques": 2,
    "views": 5
+  },
+  "2026-12-24": {
+   "clone_uniques": 0,
+   "clones": 0,
+   "view_uniques": 2,
+   "views": 3
   }
  },
  "url": "https://github.com/koua29/bruce-snake"

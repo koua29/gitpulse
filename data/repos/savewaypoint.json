@@ -2,12 +2,6 @@
  "name": "savewaypoint",
  "paths": [
   {
-   "count": 2,
-   "path": "/koua29/savewaypoint",
-   "title": "Overview",
-   "uniques": 1
-  },
-  {
    "count": 1,
    "path": "/koua29/savewaypoint/releases",
    "title": "/releases",
@@ -15,13 +9,7 @@
   }
  ],
  "private": false,
- "referrers": [
-  {
-   "count": 1,
-   "referrer": "deckyhub.com",
-   "uniques": 1
-  }
- ],
+ "referrers": [],
  "snapshots": {
   "2026-09-20": {
    "forks": 0,
@@ -588,6 +576,12 @@
    "watchers": 0
   },
   "2026-12-25": {
+   "forks": 0,
+   "open_issues": 1,
+   "stars": 1,
+   "watchers": 0
+  },
+  "2026-12-26": {
    "forks": 0,
    "open_issues": 1,
    "stars": 1,
@@ -1252,6 +1246,12 @@
   "2026-12-24": {
    "clone_uniques": 2,
    "clones": 2,
+   "view_uniques": 0,
+   "views": 0
+  },
+  "2026-12-25": {
+   "clone_uniques": 0,
+   "clones": 0,
    "view_uniques": 0,
    "views": 0
   }

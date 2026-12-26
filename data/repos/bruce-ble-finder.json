@@ -2,10 +2,10 @@
  "name": "bruce-ble-finder",
  "paths": [
   {
-   "count": 17,
+   "count": 18,
    "path": "/koua29/bruce-ble-finder",
    "title": "Overview",
-   "uniques": 13
+   "uniques": 12
   },
   {
    "count": 2,
@@ -51,28 +51,23 @@
   },
   {
    "count": 1,
-   "path": "/koua29/bruce-ble-finder/blob/main/README.fr.md",
-   "title": "/blob/main/README.fr.md",
+   "path": "/koua29/bruce-ble-finder/blob/main/docs/paypal-qr.png",
+   "title": "/blob/main/docs/paypal-qr.png",
    "uniques": 1
   },
   {
    "count": 1,
-   "path": "/koua29/bruce-ble-finder/blob/main/README.md",
-   "title": "/blob/main/README.md",
+   "path": "/koua29/bruce-ble-finder/pulls",
+   "title": "/pulls",
    "uniques": 1
   }
  ],
  "private": false,
  "referrers": [
   {
-   "count": 14,
+   "count": 15,
    "referrer": "github.com",
    "uniques": 11
-  },
-  {
-   "count": 1,
-   "referrer": "Bing",
-   "uniques": 1
   }
  ],
  "snapshots": {
@@ -845,6 +840,12 @@
    "watchers": 0
   },
   "2026-12-25": {
+   "forks": 0,
+   "open_issues": 0,
+   "stars": 8,
+   "watchers": 0
+  },
+  "2026-12-26": {
    "forks": 0,
    "open_issues": 0,
    "stars": 8,
@@ -1721,6 +1722,12 @@
    "clones": 3,
    "view_uniques": 1,
    "views": 1
+  },
+  "2026-12-25": {
+   "clone_uniques": 0,
+   "clones": 0,
+   "view_uniques": 2,
+   "views": 4
   }
  },
  "url": "https://github.com/koua29/bruce-ble-finder"

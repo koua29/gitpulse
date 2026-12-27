@@ -2,10 +2,22 @@
  "name": "bruce-black-hack-theme",
  "paths": [
   {
-   "count": 7,
+   "count": 8,
    "path": "/koua29/bruce-black-hack-theme",
    "title": "Overview",
-   "uniques": 6
+   "uniques": 7
+  },
+  {
+   "count": 2,
+   "path": "/koua29/bruce-black-hack-theme/blob/main/Black_Hack/180px/Ble.png",
+   "title": "/blob/main/Black_Hack/180px/Ble.png",
+   "uniques": 2
+  },
+  {
+   "count": 2,
+   "path": "/koua29/bruce-black-hack-theme/tree/main/Black_Hack/180px",
+   "title": "/tree/main/Black_Hack/180px",
+   "uniques": 2
   },
   {
    "count": 2,
@@ -15,8 +27,14 @@
   },
   {
    "count": 1,
-   "path": "/koua29/bruce-black-hack-theme/blob/main/Black_Hack/180px/Ble.png",
-   "title": "/blob/main/Black_Hack/180px/Ble.png",
+   "path": "/koua29/bruce-black-hack-theme/blob/main/Black_Hack/140px/Wifi.png",
+   "title": "/blob/main/Black_Hack/140px/Wifi.png",
+   "uniques": 1
+  },
+  {
+   "count": 1,
+   "path": "/koua29/bruce-black-hack-theme/blob/main/Black_Hack/180px/Connect.png",
+   "title": "/blob/main/Black_Hack/180px/Connect.png",
    "uniques": 1
   },
   {
@@ -24,20 +42,14 @@
    "path": "/koua29/bruce-black-hack-theme/tree/main/Black_Hack",
    "title": "/tree/main/Black_Hack",
    "uniques": 1
-  },
-  {
-   "count": 1,
-   "path": "/koua29/bruce-black-hack-theme/tree/main/Black_Hack/180px",
-   "title": "/tree/main/Black_Hack/180px",
-   "uniques": 1
   }
  ],
  "private": false,
  "referrers": [
   {
-   "count": 5,
+   "count": 6,
    "referrer": "github.com",
-   "uniques": 4
+   "uniques": 5
   },
   {
    "count": 3,
@@ -707,6 +719,12 @@
    "watchers": 0
   },
   "2026-12-26": {
+   "forks": 0,
+   "open_issues": 0,
+   "stars": 5,
+   "watchers": 0
+  },
+  "2026-12-27": {
    "forks": 0,
    "open_issues": 0,
    "stars": 5,
@@ -1469,6 +1487,12 @@
    "clones": 5,
    "view_uniques": 1,
    "views": 1
+  },
+  "2026-12-26": {
+   "clone_uniques": 1,
+   "clones": 1,
+   "view_uniques": 1,
+   "views": 5
   }
  },
  "url": "https://github.com/koua29/bruce-black-hack-theme"

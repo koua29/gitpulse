@@ -1,13 +1,6 @@
 {
  "name": "savewaypoint",
- "paths": [
-  {
-   "count": 1,
-   "path": "/koua29/savewaypoint/releases",
-   "title": "/releases",
-   "uniques": 1
-  }
- ],
+ "paths": [],
  "private": false,
  "referrers": [],
  "snapshots": {
@@ -582,6 +575,12 @@
    "watchers": 0
   },
   "2026-12-26": {
+   "forks": 0,
+   "open_issues": 1,
+   "stars": 1,
+   "watchers": 0
+  },
+  "2026-12-27": {
    "forks": 0,
    "open_issues": 1,
    "stars": 1,
@@ -1252,6 +1251,12 @@
   "2026-12-25": {
    "clone_uniques": 0,
    "clones": 0,
+   "view_uniques": 0,
+   "views": 0
+  },
+  "2026-12-26": {
+   "clone_uniques": 1,
+   "clones": 1,
    "view_uniques": 0,
    "views": 0
   }

@@ -2,18 +2,48 @@
  "name": "pidog-energy",
  "paths": [
   {
-   "count": 3,
+   "count": 5,
    "path": "/koua29/pidog-energy",
    "title": "Overview",
-   "uniques": 2
+   "uniques": 3
+  },
+  {
+   "count": 2,
+   "path": "/koua29/pidog-energy/tree/main/install",
+   "title": "/tree/main/install",
+   "uniques": 1
+  },
+  {
+   "count": 1,
+   "path": "/koua29/pidog-energy/blob/main/energy.py",
+   "title": "/blob/main/energy.py",
+   "uniques": 1
+  },
+  {
+   "count": 1,
+   "path": "/koua29/pidog-energy/blob/main/install/pi_service.sh",
+   "title": "/blob/main/install/pi_service.sh",
+   "uniques": 1
+  },
+  {
+   "count": 1,
+   "path": "/koua29/pidog-energy/tree/main/assets",
+   "title": "/tree/main/assets",
+   "uniques": 1
+  },
+  {
+   "count": 1,
+   "path": "/koua29/pidog-energy/tree/main/docs",
+   "title": "/tree/main/docs",
+   "uniques": 1
   }
  ],
  "private": false,
  "referrers": [
   {
-   "count": 2,
+   "count": 4,
    "referrer": "forum.sunfounder.com",
-   "uniques": 1
+   "uniques": 2
   },
   {
    "count": 1,
@@ -761,6 +791,12 @@
    "watchers": 0
   },
   "2026-12-27": {
+   "forks": 0,
+   "open_issues": 0,
+   "stars": 0,
+   "watchers": 0
+  },
+  "2026-12-28": {
    "forks": 0,
    "open_issues": 0,
    "stars": 0,
@@ -1601,6 +1637,12 @@
    "clones": 0,
    "view_uniques": 1,
    "views": 2
+  },
+  "2026-12-27": {
+   "clone_uniques": 0,
+   "clones": 0,
+   "view_uniques": 2,
+   "views": 8
   }
  },
  "url": "https://github.com/koua29/pidog-energy"

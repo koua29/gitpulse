@@ -6,12 +6,6 @@
    "path": "/koua29/koua29",
    "title": "Overview",
    "uniques": 1
-  },
-  {
-   "count": 1,
-   "path": "/koua29/koua29/blob/main/README.fr.md",
-   "title": "/blob/main/README.fr.md",
-   "uniques": 1
   }
  ],
  "private": false,
@@ -798,6 +792,12 @@
    "watchers": 0
   },
   "2026-12-27": {
+   "forks": 0,
+   "open_issues": 0,
+   "stars": 0,
+   "watchers": 0
+  },
+  "2026-12-28": {
    "forks": 0,
    "open_issues": 0,
    "stars": 0,
@@ -1672,6 +1672,12 @@
   "2026-12-26": {
    "clone_uniques": 8,
    "clones": 11,
+   "view_uniques": 0,
+   "views": 0
+  },
+  "2026-12-27": {
+   "clone_uniques": 10,
+   "clones": 18,
    "view_uniques": 0,
    "views": 0
   }

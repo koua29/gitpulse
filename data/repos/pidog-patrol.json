@@ -1,21 +1,8 @@
 {
  "name": "pidog-patrol",
- "paths": [
-  {
-   "count": 2,
-   "path": "/koua29/pidog-patrol",
-   "title": "Overview",
-   "uniques": 1
-  }
- ],
+ "paths": [],
  "private": false,
- "referrers": [
-  {
-   "count": 2,
-   "referrer": "github.com",
-   "uniques": 1
-  }
- ],
+ "referrers": [],
  "snapshots": {
   "2026-08-24": {
    "forks": 0,
@@ -762,6 +749,12 @@
    "watchers": 0
   },
   "2026-12-28": {
+   "forks": 0,
+   "open_issues": 0,
+   "stars": 0,
+   "watchers": 0
+  },
+  "2026-12-29": {
    "forks": 0,
    "open_issues": 0,
    "stars": 0,
@@ -1606,6 +1599,12 @@
   "2026-12-27": {
    "clone_uniques": 0,
    "clones": 0,
+   "view_uniques": 0,
+   "views": 0
+  },
+  "2026-12-28": {
+   "clone_uniques": 2,
+   "clones": 2,
    "view_uniques": 0,
    "views": 0
   }

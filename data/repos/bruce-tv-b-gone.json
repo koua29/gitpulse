@@ -5,19 +5,19 @@
    "count": 23,
    "path": "/koua29/bruce-tv-b-gone",
    "title": "Overview",
-   "uniques": 16
+   "uniques": 15
   },
   {
-   "count": 6,
+   "count": 7,
    "path": "/koua29/bruce-tv-b-gone/blob/main/tvbgone.ir",
    "title": "/blob/main/tvbgone.ir",
-   "uniques": 4
+   "uniques": 5
   },
   {
-   "count": 4,
+   "count": 5,
    "path": "/koua29/bruce-tv-b-gone/blob/main/TV-B-Gone.js",
    "title": "/blob/main/TV-B-Gone.js",
-   "uniques": 4
+   "uniques": 5
   },
   {
    "count": 1,
@@ -34,14 +34,14 @@
    "uniques": 9
   },
   {
-   "count": 3,
-   "referrer": "Bing",
-   "uniques": 3
+   "count": 4,
+   "referrer": "Google",
+   "uniques": 4
   },
   {
-   "count": 3,
-   "referrer": "Google",
-   "uniques": 3
+   "count": 2,
+   "referrer": "Bing",
+   "uniques": 2
   }
  ],
  "snapshots": {
@@ -832,6 +832,12 @@
    "watchers": 0
   },
   "2026-12-28": {
+   "forks": 0,
+   "open_issues": 0,
+   "stars": 7,
+   "watchers": 0
+  },
+  "2026-12-29": {
    "forks": 0,
    "open_issues": 0,
    "stars": 7,
@@ -1726,6 +1732,12 @@
    "clones": 2,
    "view_uniques": 3,
    "views": 8
+  },
+  "2026-12-28": {
+   "clone_uniques": 1,
+   "clones": 1,
+   "view_uniques": 2,
+   "views": 4
   }
  },
  "url": "https://github.com/koua29/bruce-tv-b-gone"

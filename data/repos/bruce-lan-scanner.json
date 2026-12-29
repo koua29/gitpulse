@@ -2,10 +2,10 @@
  "name": "bruce-lan-scanner",
  "paths": [
   {
-   "count": 8,
+   "count": 7,
    "path": "/koua29/bruce-lan-scanner",
    "title": "Overview",
-   "uniques": 6
+   "uniques": 5
   },
   {
    "count": 2,
@@ -41,9 +41,9 @@
  "private": false,
  "referrers": [
   {
-   "count": 5,
+   "count": 4,
    "referrer": "github.com",
-   "uniques": 3
+   "uniques": 2
   },
   {
    "count": 1,
@@ -839,6 +839,12 @@
    "watchers": 0
   },
   "2026-12-28": {
+   "forks": 0,
+   "open_issues": 0,
+   "stars": 7,
+   "watchers": 0
+  },
+  "2026-12-29": {
    "forks": 0,
    "open_issues": 0,
    "stars": 7,
@@ -1731,6 +1737,12 @@
   "2026-12-27": {
    "clone_uniques": 0,
    "clones": 0,
+   "view_uniques": 0,
+   "views": 0
+  },
+  "2026-12-28": {
+   "clone_uniques": 3,
+   "clones": 3,
    "view_uniques": 0,
    "views": 0
   }

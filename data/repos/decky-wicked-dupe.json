@@ -1,8 +1,21 @@
 {
  "name": "decky-wicked-dupe",
- "paths": [],
+ "paths": [
+  {
+   "count": 1,
+   "path": "/koua29/decky-wicked-dupe",
+   "title": "Overview",
+   "uniques": 1
+  }
+ ],
  "private": false,
- "referrers": [],
+ "referrers": [
+  {
+   "count": 1,
+   "referrer": "Google",
+   "uniques": 1
+  }
+ ],
  "snapshots": {
   "2026-11-09": {
    "forks": 0,
@@ -287,6 +300,12 @@
    "watchers": 0
   },
   "2026-12-28": {
+   "forks": 0,
+   "open_issues": 1,
+   "stars": 0,
+   "watchers": 0
+  },
+  "2026-12-29": {
    "forks": 0,
    "open_issues": 1,
    "stars": 0,
@@ -671,6 +690,12 @@
    "clones": 0,
    "view_uniques": 0,
    "views": 0
+  },
+  "2026-12-28": {
+   "clone_uniques": 0,
+   "clones": 0,
+   "view_uniques": 1,
+   "views": 1
   }
  },
  "url": "https://github.com/koua29/decky-wicked-dupe"

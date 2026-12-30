@@ -5,7 +5,7 @@
    "count": 41,
    "path": "/koua29/bruce-flock-detector",
    "title": "Overview",
-   "uniques": 26
+   "uniques": 25
   },
   {
    "count": 6,
@@ -24,6 +24,18 @@
    "path": "/koua29/bruce-flock-detector/blob/main/README.md",
    "title": "/blob/main/README.md",
    "uniques": 2
+  },
+  {
+   "count": 1,
+   "path": "/koua29/bruce-flock-detector/blob/main/LICENSE",
+   "title": "/blob/main/LICENSE",
+   "uniques": 1
+  },
+  {
+   "count": 1,
+   "path": "/koua29/bruce-flock-detector/blob/main/docs/ras.jpg",
+   "title": "/blob/main/docs/ras.jpg",
+   "uniques": 1
   },
   {
    "count": 1,
@@ -48,18 +60,6 @@
    "path": "/koua29/bruce-flock-detector/blob/main/sigs.json",
    "title": "/blob/main/sigs.json",
    "uniques": 1
-  },
-  {
-   "count": 1,
-   "path": "/koua29/bruce-flock-detector/branches",
-   "title": "/branches",
-   "uniques": 1
-  },
-  {
-   "count": 1,
-   "path": "/koua29/bruce-flock-detector/commit/9ebcbdf25648c484ec64b8c6b65ca07a0e59600f",
-   "title": "/commit/9ebcbdf25648c484ec64b8c6b65ca07a0e59600f",
-   "uniques": 1
   }
  ],
  "private": false,
@@ -68,6 +68,11 @@
    "count": 24,
    "referrer": "github.com",
    "uniques": 16
+  },
+  {
+   "count": 2,
+   "referrer": "Google",
+   "uniques": 2
   },
   {
    "count": 2,
@@ -874,6 +879,12 @@
    "watchers": 0
   },
   "2026-12-29": {
+   "forks": 1,
+   "open_issues": 0,
+   "stars": 26,
+   "watchers": 0
+  },
+  "2026-12-30": {
    "forks": 1,
    "open_issues": 0,
    "stars": 26,
@@ -1774,6 +1785,12 @@
    "clones": 4,
    "view_uniques": 4,
    "views": 5
+  },
+  "2026-12-29": {
+   "clone_uniques": 2,
+   "clones": 3,
+   "view_uniques": 4,
+   "views": 6
   }
  },
  "url": "https://github.com/koua29/bruce-flock-detector"

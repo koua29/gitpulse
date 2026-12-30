@@ -1,13 +1,6 @@
 {
  "name": "gitpulse",
- "paths": [
-  {
-   "count": 1,
-   "path": "/koua29/gitpulse/blob/main/README.md",
-   "title": "/blob/main/README.md",
-   "uniques": 1
-  }
- ],
+ "paths": [],
  "private": false,
  "referrers": [],
  "snapshots": {
@@ -798,6 +791,12 @@
    "watchers": 0
   },
   "2026-12-29": {
+   "forks": 0,
+   "open_issues": 0,
+   "stars": 0,
+   "watchers": 0
+  },
+  "2026-12-30": {
    "forks": 0,
    "open_issues": 0,
    "stars": 0,
@@ -1684,6 +1683,12 @@
   "2026-12-28": {
    "clone_uniques": 12,
    "clones": 19,
+   "view_uniques": 0,
+   "views": 0
+  },
+  "2026-12-29": {
+   "clone_uniques": 7,
+   "clones": 13,
    "view_uniques": 0,
    "views": 0
   }

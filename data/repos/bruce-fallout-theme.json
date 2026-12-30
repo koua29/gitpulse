@@ -2,16 +2,10 @@
  "name": "bruce-fallout-theme",
  "paths": [
   {
-   "count": 20,
+   "count": 24,
    "path": "/koua29/bruce-fallout-theme",
    "title": "Overview",
-   "uniques": 12
-  },
-  {
-   "count": 3,
-   "path": "/koua29/bruce-fallout-theme/blob/main/docs/hero.png",
-   "title": "/blob/main/docs/hero.png",
-   "uniques": 3
+   "uniques": 14
   },
   {
    "count": 2,
@@ -65,14 +59,14 @@
  "private": false,
  "referrers": [
   {
-   "count": 8,
+   "count": 9,
    "referrer": "github.com",
-   "uniques": 7
+   "uniques": 8
   },
   {
-   "count": 5,
+   "count": 7,
    "referrer": "bruce.computer",
-   "uniques": 4
+   "uniques": 5
   }
  ],
  "snapshots": {
@@ -821,6 +815,12 @@
    "watchers": 0
   },
   "2026-12-29": {
+   "forks": 0,
+   "open_issues": 0,
+   "stars": 5,
+   "watchers": 0
+  },
+  "2026-12-30": {
    "forks": 0,
    "open_issues": 0,
    "stars": 5,
@@ -1667,6 +1667,12 @@
    "clones": 0,
    "view_uniques": 1,
    "views": 1
+  },
+  "2026-12-29": {
+   "clone_uniques": 1,
+   "clones": 1,
+   "view_uniques": 2,
+   "views": 4
   }
  },
  "url": "https://github.com/koua29/bruce-fallout-theme"

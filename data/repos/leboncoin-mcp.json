@@ -1,6 +1,67 @@
 {
  "name": "leboncoin-mcp",
- "paths": [],
+ "paths": [
+  {
+   "count": 12,
+   "path": "/koua29/leboncoin-mcp/activity",
+   "title": "/activity",
+   "uniques": 1
+  },
+  {
+   "count": 5,
+   "path": "/koua29/leboncoin-mcp/labels",
+   "title": "/labels",
+   "uniques": 1
+  },
+  {
+   "count": 4,
+   "path": "/koua29/leboncoin-mcp/milestones",
+   "title": "/milestones",
+   "uniques": 1
+  },
+  {
+   "count": 4,
+   "path": "/koua29/leboncoin-mcp/releases/tag/v1.0.0",
+   "title": "/releases/tag/v1.0.0",
+   "uniques": 1
+  },
+  {
+   "count": 2,
+   "path": "/koua29/leboncoin-mcp",
+   "title": "Overview",
+   "uniques": 1
+  },
+  {
+   "count": 2,
+   "path": "/koua29/leboncoin-mcp/actions",
+   "title": "/actions",
+   "uniques": 1
+  },
+  {
+   "count": 2,
+   "path": "/koua29/leboncoin-mcp/blob/master/.gitignore",
+   "title": "/blob/master/.gitignore",
+   "uniques": 1
+  },
+  {
+   "count": 2,
+   "path": "/koua29/leboncoin-mcp/blob/master/LICENSE",
+   "title": "/blob/master/LICENSE",
+   "uniques": 1
+  },
+  {
+   "count": 2,
+   "path": "/koua29/leboncoin-mcp/blob/master/README.md",
+   "title": "/blob/master/README.md",
+   "uniques": 1
+  },
+  {
+   "count": 2,
+   "path": "/koua29/leboncoin-mcp/blob/master/requirements.txt",
+   "title": "/blob/master/requirements.txt",
+   "uniques": 1
+  }
+ ],
  "private": false,
  "referrers": [],
  "snapshots": {
@@ -605,6 +666,12 @@
    "watchers": 0
   },
   "2026-12-30": {
+   "forks": 0,
+   "open_issues": 0,
+   "stars": 0,
+   "watchers": 0
+  },
+  "2026-12-31": {
    "forks": 0,
    "open_issues": 0,
    "stars": 0,
@@ -1307,6 +1374,12 @@
    "clones": 1,
    "view_uniques": 0,
    "views": 0
+  },
+  "2026-12-30": {
+   "clone_uniques": 0,
+   "clones": 0,
+   "view_uniques": 1,
+   "views": 54
   }
  },
  "url": "https://github.com/koua29/leboncoin-mcp"

@@ -1,6 +1,49 @@
 {
  "name": "gitpulse",
- "paths": [],
+ "paths": [
+  {
+   "count": 1,
+   "path": "/koua29/gitpulse",
+   "title": "Overview",
+   "uniques": 1
+  },
+  {
+   "count": 1,
+   "path": "/koua29/gitpulse/blob/main/docs/img/dashboard.png",
+   "title": "/blob/main/docs/img/dashboard.png",
+   "uniques": 1
+  },
+  {
+   "count": 1,
+   "path": "/koua29/gitpulse/blob/main/docs/img/pat-scopes.png",
+   "title": "/blob/main/docs/img/pat-scopes.png",
+   "uniques": 1
+  },
+  {
+   "count": 1,
+   "path": "/koua29/gitpulse/blob/main/docs/img/paypal-qr.png",
+   "title": "/blob/main/docs/img/paypal-qr.png",
+   "uniques": 1
+  },
+  {
+   "count": 1,
+   "path": "/koua29/gitpulse/blob/main/update_profile.py",
+   "title": "/blob/main/update_profile.py",
+   "uniques": 1
+  },
+  {
+   "count": 1,
+   "path": "/koua29/gitpulse/commit/5ae8b04e0edec5db13106329e26d4484919572d8",
+   "title": "/commit/5ae8b04e0edec5db13106329e26d4484919572d8",
+   "uniques": 1
+  },
+  {
+   "count": 1,
+   "path": "/koua29/gitpulse/releases",
+   "title": "/releases",
+   "uniques": 1
+  }
+ ],
  "private": false,
  "referrers": [],
  "snapshots": {
@@ -797,6 +840,12 @@
    "watchers": 0
   },
   "2026-12-30": {
+   "forks": 0,
+   "open_issues": 0,
+   "stars": 0,
+   "watchers": 0
+  },
+  "2026-12-31": {
    "forks": 0,
    "open_issues": 0,
    "stars": 0,
@@ -1691,6 +1740,12 @@
    "clones": 13,
    "view_uniques": 0,
    "views": 0
+  },
+  "2026-12-30": {
+   "clone_uniques": 6,
+   "clones": 9,
+   "view_uniques": 1,
+   "views": 7
   }
  },
  "url": "https://github.com/koua29/gitpulse"

@@ -1,6 +1,13 @@
 {
  "name": "decky-stwebsrv",
- "paths": [],
+ "paths": [
+  {
+   "count": 2,
+   "path": "/koua29/decky-stwebsrv",
+   "title": "Overview",
+   "uniques": 2
+  }
+ ],
  "private": false,
  "referrers": [],
  "snapshots": {
@@ -635,6 +642,12 @@
    "watchers": 0
   },
   "2026-12-30": {
+   "forks": 1,
+   "open_issues": 1,
+   "stars": 0,
+   "watchers": 0
+  },
+  "2026-12-31": {
    "forks": 1,
    "open_issues": 1,
    "stars": 0,
@@ -1367,6 +1380,12 @@
    "clones": 2,
    "view_uniques": 0,
    "views": 0
+  },
+  "2026-12-30": {
+   "clone_uniques": 0,
+   "clones": 0,
+   "view_uniques": 2,
+   "views": 2
   }
  },
  "url": "https://github.com/koua29/decky-stwebsrv"

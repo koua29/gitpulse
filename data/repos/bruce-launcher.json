@@ -2,7 +2,7 @@
  "name": "bruce-launcher",
  "paths": [
   {
-   "count": 11,
+   "count": 12,
    "path": "/koua29/bruce-launcher",
    "title": "Overview",
    "uniques": 10
@@ -18,18 +18,6 @@
    "path": "/koua29/bruce-launcher/blob/main/docs/categories.jpg",
    "title": "/blob/main/docs/categories.jpg",
    "uniques": 1
-  },
-  {
-   "count": 1,
-   "path": "/koua29/bruce-launcher/tree/main",
-   "title": "/tree/main",
-   "uniques": 1
-  },
-  {
-   "count": 1,
-   "path": "/koua29/bruce-launcher/tree/main/docs",
-   "title": "/tree/main/docs",
-   "uniques": 1
   }
  ],
  "private": false,
@@ -40,14 +28,9 @@
    "uniques": 5
   },
   {
-   "count": 1,
+   "count": 3,
    "referrer": "Bing",
-   "uniques": 1
-  },
-  {
-   "count": 1,
-   "referrer": "search.brave.com",
-   "uniques": 1
+   "uniques": 2
   }
  ],
  "snapshots": {
@@ -850,6 +833,12 @@
    "watchers": 0
   },
   "2026-12-30": {
+   "forks": 0,
+   "open_issues": 0,
+   "stars": 3,
+   "watchers": 0
+  },
+  "2026-12-31": {
    "forks": 0,
    "open_issues": 0,
    "stars": 3,
@@ -1756,6 +1745,12 @@
    "clones": 1,
    "view_uniques": 0,
    "views": 0
+  },
+  "2026-12-30": {
+   "clone_uniques": 3,
+   "clones": 3,
+   "view_uniques": 1,
+   "views": 2
   }
  },
  "url": "https://github.com/koua29/bruce-launcher"

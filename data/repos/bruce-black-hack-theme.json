@@ -2,22 +2,10 @@
  "name": "bruce-black-hack-theme",
  "paths": [
   {
-   "count": 11,
+   "count": 12,
    "path": "/koua29/bruce-black-hack-theme",
    "title": "Overview",
-   "uniques": 9
-  },
-  {
-   "count": 2,
-   "path": "/koua29/bruce-black-hack-theme/blob/main/Black_Hack/180px/Ble.png",
-   "title": "/blob/main/Black_Hack/180px/Ble.png",
-   "uniques": 2
-  },
-  {
-   "count": 2,
-   "path": "/koua29/bruce-black-hack-theme/tree/main/Black_Hack/180px",
-   "title": "/tree/main/Black_Hack/180px",
-   "uniques": 2
+   "uniques": 10
   },
   {
    "count": 2,
@@ -33,21 +21,27 @@
   },
   {
    "count": 1,
+   "path": "/koua29/bruce-black-hack-theme/blob/main/Black_Hack/180px/Ble.png",
+   "title": "/blob/main/Black_Hack/180px/Ble.png",
+   "uniques": 1
+  },
+  {
+   "count": 1,
    "path": "/koua29/bruce-black-hack-theme/blob/main/Black_Hack/180px/Connect.png",
    "title": "/blob/main/Black_Hack/180px/Connect.png",
    "uniques": 1
   },
   {
    "count": 1,
-   "path": "/koua29/bruce-black-hack-theme/tree/main/Black_Hack",
-   "title": "/tree/main/Black_Hack",
+   "path": "/koua29/bruce-black-hack-theme/tree/main/Black_Hack/180px",
+   "title": "/tree/main/Black_Hack/180px",
    "uniques": 1
   }
  ],
  "private": false,
  "referrers": [
   {
-   "count": 9,
+   "count": 8,
    "referrer": "github.com",
    "uniques": 7
   },
@@ -749,6 +743,12 @@
    "watchers": 0
   },
   "2026-12-31": {
+   "forks": 0,
+   "open_issues": 0,
+   "stars": 5,
+   "watchers": 0
+  },
+  "2027-01-01": {
    "forks": 0,
    "open_issues": 0,
    "stars": 5,
@@ -1541,6 +1541,12 @@
    "clones": 2,
    "view_uniques": 0,
    "views": 0
+  },
+  "2026-12-31": {
+   "clone_uniques": 3,
+   "clones": 3,
+   "view_uniques": 2,
+   "views": 3
   }
  },
  "url": "https://github.com/koua29/bruce-black-hack-theme"

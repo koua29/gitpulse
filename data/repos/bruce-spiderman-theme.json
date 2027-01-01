@@ -2,16 +2,10 @@
  "name": "bruce-spiderman-theme",
  "paths": [
   {
-   "count": 7,
+   "count": 6,
    "path": "/koua29/bruce-spiderman-theme",
    "title": "Overview",
-   "uniques": 5
-  },
-  {
-   "count": 1,
-   "path": "/koua29/bruce-spiderman-theme/tree/main/Spiderman",
-   "title": "/tree/main/Spiderman",
-   "uniques": 1
+   "uniques": 4
   }
  ],
  "private": false,
@@ -22,9 +16,9 @@
    "uniques": 2
   },
   {
-   "count": 2,
+   "count": 1,
    "referrer": "github.com",
-   "uniques": 2
+   "uniques": 1
   }
  ],
  "snapshots": {
@@ -779,6 +773,12 @@
    "watchers": 0
   },
   "2026-12-31": {
+   "forks": 0,
+   "open_issues": 0,
+   "stars": 0,
+   "watchers": 0
+  },
+  "2027-01-01": {
    "forks": 0,
    "open_issues": 0,
    "stars": 0,
@@ -1627,6 +1627,12 @@
    "views": 2
   },
   "2026-12-30": {
+   "clone_uniques": 0,
+   "clones": 0,
+   "view_uniques": 0,
+   "views": 0
+  },
+  "2026-12-31": {
    "clone_uniques": 0,
    "clones": 0,
    "view_uniques": 0,

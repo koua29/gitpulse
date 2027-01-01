@@ -2,10 +2,10 @@
  "name": "pidog-energy",
  "paths": [
   {
-   "count": 4,
+   "count": 5,
    "path": "/koua29/pidog-energy",
    "title": "Overview",
-   "uniques": 2
+   "uniques": 3
   },
   {
    "count": 2,
@@ -41,9 +41,9 @@
  "private": false,
  "referrers": [
   {
-   "count": 4,
+   "count": 5,
    "referrer": "forum.sunfounder.com",
-   "uniques": 2
+   "uniques": 3
   }
  ],
  "snapshots": {
@@ -810,6 +810,12 @@
    "watchers": 0
   },
   "2026-12-31": {
+   "forks": 0,
+   "open_issues": 0,
+   "stars": 0,
+   "watchers": 0
+  },
+  "2027-01-01": {
    "forks": 0,
    "open_issues": 0,
    "stars": 0,
@@ -1674,6 +1680,12 @@
    "clones": 1,
    "view_uniques": 0,
    "views": 0
+  },
+  "2026-12-31": {
+   "clone_uniques": 1,
+   "clones": 1,
+   "view_uniques": 1,
+   "views": 1
   }
  },
  "url": "https://github.com/koua29/pidog-energy"
